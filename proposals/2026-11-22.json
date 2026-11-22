@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-22",
+  "searches": [
+    "PlayStation Blog new PS5 games this week November 2026",
+    "PS5 games released November 21 2026",
+    "PlayStation Store Canada new releases PS5 November 22 2026",
+    "PlayStation Store Black Friday sale 2026 Canada dates",
+    "Walmart Canada EB Games flyer PS5 games deals this week November 2026",
+    "Hozy PS5 home restoration game release date PlayStation Blog"
+  ],
+  "new_games": [
+    {
+      "title": "Hozy",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Home renovation sim",
+      "release_date": "2026-11-09",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10019621",
+      "metacritic_url": null,
+      "deku_url": "https://www.dekudeals.com/items/hozy?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://gematsu.com/2026/11/hozy-for-ps5-xbox-series-launches-november-9",
+        "https://store.playstation.com/en-ca/concept/10019621",
+        "https://www.dekudeals.com/items/hozy"
+      ],
+      "note": "Catch-up (released within last 14 days); $19.99 on PS Store CA; Metacritic page not checked."
+    }
+  ],
+  "updates": [],
+  "flyer_prices": [
+    {"id": "PS5-0185", "store": "EB Games", "price": 49.99, "regular": 89.99, "valid_from": "2026-11-16", "valid_to": "2026-12-02", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]},
+    {"id": "PS5-0195", "store": "EB Games", "price": 49.99, "regular": 79.99, "valid_from": "2026-11-16", "valid_to": "2026-12-02", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]},
+    {"id": "PS5-0265", "store": "EB Games", "price": 64.99, "regular": 89.99, "valid_from": "2026-11-16", "valid_to": "2026-12-02", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]},
+    {"id": "PS5-0216", "store": "EB Games", "price": 64.99, "regular": 79.99, "valid_from": "2026-11-19", "valid_to": "2026-12-02", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]},
+    {"id": "PS5-0205", "store": "EB Games", "price": 54.99, "regular": 79.99, "valid_from": "2026-11-22", "valid_to": "2026-11-29", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]},
+    {"id": "PS5-0184", "store": "EB Games", "price": 79.99, "regular": 99.99, "valid_from": "2026-11-26", "valid_to": "2026-12-03", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]},
+    {"id": "PS5-0206", "store": "EB Games", "price": 74.99, "regular": 99.99, "valid_from": "2026-11-26", "valid_to": "2026-12-03", "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]}
+  ],
+  "events": [
+    {
+      "name": "PlayStation Black Friday 2026",
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "formats": ["digital", "disc"],
+      "special": true,
+      "evidence": ["https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/"]
+    },
+    {
+      "name": "EB Games Black Friday 2026",
+      "start": "2026-11-19",
+      "end": "2026-11-30",
+      "formats": ["disc"],
+      "special": true,
+      "evidence": ["https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/"]
+    }
+  ]
+}
