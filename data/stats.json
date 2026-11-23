@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22",
+ "generated_at": "2026-11-23",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -67,13 +67,13 @@
     },
     {
      "label": "6–12 Months",
-     "median": 29.5,
+     "median": 30.0,
      "games": 88
     },
     {
      "label": "12+ Months",
-     "median": 33.0,
-     "games": 44
+     "median": 33,
+     "games": 45
     }
    ]
   }
@@ -273,22 +273,21 @@
    "id": "PLAYSTATIONB",
    "name": "PlayStation Black Friday 2026",
    "start": "2026-11-16",
-   "end": "2026-11-30",
+   "end": "2026-12-03",
    "special": true,
    "expected": false,
    "note": null,
-   "source": "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/",
+   "source": "https://mobilesyrup.com/2026/11/16/playstation-black-friday-2026-deals/",
    "formats": [
-    "digital",
-    "disc"
+    "digital"
    ],
    "digital": {
     "games": 0,
     "median": null
    },
    "disc": {
-    "games": 51,
-    "median": 27
+    "games": 0,
+    "median": null
    }
   },
   {
@@ -308,8 +307,8 @@
     "median": null
    },
    "disc": {
-    "games": 0,
-    "median": null
+    "games": 47,
+    "median": 27
    }
   },
   {
@@ -454,7 +453,8 @@
    "events": [
     "Black Friday (ends)",
     "Boxing Week",
-    "Holiday Sale"
+    "Holiday Sale",
+    "PlayStation Black Friday (ends)"
    ],
    "special": true
   }
@@ -1279,7 +1279,7 @@
      "date": "2026-11-19",
      "age": 20.5,
      "pct": 31,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -1779,8 +1779,24 @@
      "date": "2026-11-17",
      "age": 16.7,
      "pct": 44,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-17",
+     "age": 16.7,
+     "pct": 44,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-17",
+     "age": 16.7,
+     "pct": 44,
+     "event": null,
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
@@ -1977,7 +1993,7 @@
      "date": "2026-11-20",
      "age": 13.2,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -2574,7 +2590,7 @@
      "date": "2026-11-21",
      "age": 13.7,
      "pct": 46,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -4566,7 +4582,7 @@
      "date": "2026-11-18",
      "age": 14.0,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -4670,7 +4686,7 @@
      "date": "2026-11-19",
      "age": 13.3,
      "pct": 27,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -6415,7 +6431,7 @@
      "date": "2026-11-20",
      "age": 12.7,
      "pct": 31,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -6510,7 +6526,7 @@
      "date": "2026-11-18",
      "age": 15.6,
      "pct": 27,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -7154,7 +7170,7 @@
      "date": "2026-11-19",
      "age": 13.3,
      "pct": 44,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -11346,7 +11362,7 @@
      "date": "2026-11-21",
      "age": 15.0,
      "pct": 30,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -11688,7 +11704,7 @@
      "date": "2026-11-19",
      "age": 12.9,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -13338,7 +13354,7 @@
     "disc": {
      "age": 11.6,
      "pct": 27,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -13357,7 +13373,7 @@
      "date": "2026-11-19",
      "age": 11.6,
      "pct": 27,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -13801,7 +13817,7 @@
      "date": "2026-11-21",
      "age": 13.0,
      "pct": 0,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -15671,7 +15687,7 @@
      "date": "2026-11-19",
      "age": 12.9,
      "pct": 50,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -15933,7 +15949,7 @@
      "date": "2026-11-19",
      "age": 17.0,
      "pct": 33,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -17160,8 +17176,24 @@
      "date": "2026-11-18",
      "age": 14.2,
      "pct": 78,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-18",
+     "age": 14.2,
+     "pct": 78,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-21",
+     "age": 14.3,
+     "pct": 78,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
      "us_pct": false
     }
    ],
@@ -18096,7 +18128,7 @@
      "date": "2026-11-17",
      "age": 13.3,
      "pct": 57,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -18502,7 +18534,7 @@
      "date": "2026-11-18",
      "age": 14.4,
      "pct": 63,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -19183,7 +19215,7 @@
      "date": "2026-11-19",
      "age": 21.6,
      "pct": 38,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -19211,7 +19243,7 @@
      14,
      43,
      43,
-     null
+     43
     ]
    },
    "first": {
@@ -19226,7 +19258,7 @@
    },
    "lowest": {
     "digital": null,
-    "disc": 39.99
+    "disc": 39.95
    },
    "launch": {
     "digital": null,
@@ -19385,13 +19417,21 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-23",
+     "age": 17.1,
+     "pct": 43,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 0,
-      "price": 69.95,
+      "pct": 43,
+      "price": 39.95,
       "store": "Best Buy",
       "end": null
      }
@@ -20157,7 +20197,7 @@
      "date": "2026-11-20",
      "age": 15.9,
      "pct": 36,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -21688,7 +21728,7 @@
      "date": "2026-11-19",
      "age": 15.4,
      "pct": 57,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -25950,7 +25990,7 @@
     "disc": {
      "age": 5.8,
      "pct": 17,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -26002,7 +26042,7 @@
      "date": "2026-11-21",
      "age": 5.8,
      "pct": 17,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -26050,7 +26090,7 @@
     "disc": {
      "age": 1.8,
      "pct": 20,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "EB Games",
      "us_pct": false
     }
@@ -26078,7 +26118,7 @@
      "date": "2026-11-26",
      "age": 1.8,
      "pct": 20,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "EB Games",
      "us_pct": false
     }
@@ -26202,8 +26242,24 @@
      "date": "2026-11-16",
      "age": 6.6,
      "pct": 44,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 6.6,
+     "pct": 44,
+     "event": null,
+     "store": "EB Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-19",
+     "age": 6.7,
+     "pct": 44,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
      "us_pct": false
     }
    ],
@@ -27798,7 +27854,7 @@
      "date": "2026-11-22",
      "age": 9.5,
      "pct": 60,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -28174,7 +28230,7 @@
     "disc": {
      "age": 3.4,
      "pct": 38,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "EB Games",
      "us_pct": false
     }
@@ -28202,8 +28258,32 @@
      "date": "2026-11-16",
      "age": 3.4,
      "pct": 38,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "EB Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 3.4,
+     "pct": 38,
+     "event": null,
+     "store": "EB Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-18",
+     "age": 3.4,
+     "pct": 38,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-21",
+     "age": 3.5,
+     "pct": 38,
+     "event": "EBGAMESBLACK",
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
@@ -28250,7 +28330,7 @@
     "disc": {
      "age": 9.4,
      "pct": 18,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -28302,7 +28382,7 @@
      "date": "2026-11-19",
      "age": 9.4,
      "pct": 18,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -28732,7 +28812,7 @@
     "disc": {
      "age": 1.8,
      "pct": 13,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -28760,7 +28840,7 @@
      "date": "2026-11-19",
      "age": 1.8,
      "pct": 13,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -28860,7 +28940,7 @@
      "date": "2026-11-22",
      "age": 4.5,
      "pct": 31,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "EB Games",
      "us_pct": false
     }
@@ -28908,7 +28988,7 @@
     "disc": {
      "age": 2.8,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "EB Games",
      "us_pct": false
     }
@@ -28936,7 +29016,7 @@
      "date": "2026-11-26",
      "age": 2.8,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "EB Games",
      "us_pct": false
     }
@@ -28984,7 +29064,7 @@
     "disc": {
      "age": 10.1,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -29060,7 +29140,7 @@
      "date": "2026-11-22",
      "age": 10.1,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -29273,7 +29353,7 @@
      "date": "2026-11-20",
      "age": 6.1,
      "pct": 22,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -29646,7 +29726,7 @@
      "date": "2026-11-21",
      "age": 9.5,
      "pct": 38,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -29740,7 +29820,7 @@
      "date": "2026-11-19",
      "age": 2.8,
      "pct": 19,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -30259,7 +30339,7 @@
     "disc": {
      "age": 1.4,
      "pct": 20,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -30287,7 +30367,7 @@
      "date": "2026-11-19",
      "age": 1.4,
      "pct": 20,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -30591,7 +30671,7 @@
     "disc": {
      "age": 2.0,
      "pct": 21,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -30619,7 +30699,7 @@
      "date": "2026-11-21",
      "age": 2.0,
      "pct": 21,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -30840,10 +30920,10 @@
      "us_pct": false
     },
     "disc": {
-     "age": 7.4,
-     "pct": 40,
-     "event": "PLAYSTATIONB",
-     "store": "Video Games Plus",
+     "age": 7.3,
+     "pct": 18,
+     "event": null,
+     "store": "PNP Games",
      "us_pct": false
     }
    },
@@ -30891,10 +30971,18 @@
    ],
    "obs_disc": [
     {
+     "date": "2026-11-16",
+     "age": 7.3,
+     "pct": 18,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
      "date": "2026-11-19",
      "age": 7.4,
      "pct": 40,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -31058,7 +31146,7 @@
      "date": "2026-11-20",
      "age": 5.1,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -31253,7 +31341,7 @@
     "disc": {
      "age": 8.1,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -31289,7 +31377,7 @@
      "date": "2026-11-22",
      "age": 8.1,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -31461,7 +31549,7 @@
      "date": "2026-11-20",
      "age": 7.9,
      "pct": 50,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -31555,7 +31643,7 @@
      "date": "2026-11-19",
      "age": 7.1,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -32145,7 +32233,7 @@
     "disc": {
      "age": 8.6,
      "pct": 27,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -32173,7 +32261,7 @@
      "date": "2026-11-20",
      "age": 8.6,
      "pct": 27,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -32215,7 +32303,7 @@
     "disc": {
      "age": 2.0,
      "pct": 28,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "PNP Games",
      "us_pct": false
     }
@@ -32243,8 +32331,40 @@
      "date": "2026-11-16",
      "age": 2.0,
      "pct": 28,
-     "event": "PLAYSTATIONB",
+     "event": null,
      "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 2.0,
+     "pct": 28,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 2.0,
+     "pct": 28,
+     "event": null,
+     "store": "EB Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 2.0,
+     "pct": 28,
+     "event": null,
+     "store": "EB Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-19",
+     "age": 2.1,
+     "pct": 28,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
      "us_pct": false
     }
    ],
@@ -32925,7 +33045,7 @@
     "disc": {
      "age": 2.4,
      "pct": 14,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -32953,7 +33073,7 @@
      "date": "2026-11-22",
      "age": 2.4,
      "pct": 14,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -32980,7 +33100,7 @@
     "disc": [
      null,
      17,
-     17,
+     33,
      null
     ]
    },
@@ -33002,7 +33122,7 @@
    },
    "lowest": {
     "digital": 26.74,
-    "disc": 49.99
+    "disc": 39.99
    },
    "launch": {
     "digital": 53.49,
@@ -33060,11 +33180,11 @@
      "us_pct": false
     },
     {
-     "date": "2026-11-20",
-     "age": 8.3,
-     "pct": 17,
-     "event": "PLAYSTATIONB",
-     "store": "Video Games Plus",
+     "date": "2026-11-23",
+     "age": 8.4,
+     "pct": 33,
+     "event": "EBGAMESBLACK",
+     "store": "PNP Games",
      "us_pct": false
     }
    ],
@@ -33077,8 +33197,8 @@
       "end": "2026-12-01"
      },
      "disc": {
-      "pct": 17,
-      "price": 49.99,
+      "pct": 33,
+      "price": 39.99,
       "store": "PNP Games",
       "end": null
      }
@@ -33249,7 +33369,7 @@
     "disc": {
      "age": 6.7,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -33301,7 +33421,7 @@
      "date": "2026-11-21",
      "age": 6.7,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -33411,7 +33531,7 @@
      "date": "2026-11-22",
      "age": 9.3,
      "pct": 25,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -33885,7 +34005,7 @@
     "disc": {
      "age": 3.5,
      "pct": 19,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -33921,7 +34041,7 @@
      "date": "2026-11-19",
      "age": 3.5,
      "pct": 19,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -34112,7 +34232,7 @@
      "date": "2026-11-21",
      "age": 7.9,
      "pct": 36,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Best Buy",
      "us_pct": false
     }
@@ -34379,7 +34499,7 @@
      "date": "2026-11-19",
      "age": 9.2,
      "pct": 50,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "PNP Games",
      "us_pct": false
     }
@@ -36557,7 +36677,7 @@
     "disc": {
      "age": 1.8,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }
@@ -36576,7 +36696,7 @@
      "date": "2026-11-22",
      "age": 1.8,
      "pct": 11,
-     "event": "PLAYSTATIONB",
+     "event": "EBGAMESBLACK",
      "store": "Video Games Plus",
      "us_pct": false
     }

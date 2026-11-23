@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-23",
+  "searches": [
+    "The Binding of Isaac Repentance + Online PS5 PlayStation Store",
+    "PlayStation Blog new PS5 games this week November 23 2026",
+    "PS5 new releases November 22 2026",
+    "PlayStation Store Canada Black Friday sale 2026 dates",
+    "PS5 games released this week 16th-22nd November 2026 Push Square",
+    "PlayStation Store Canada new releases PS5 November 2026",
+    "Jaden Industries Cozy Automation Puzzler PS5 PlayStation Store",
+    "Raccoin Chaos Max Edition PS5 store.playstation.com en-ca",
+    "Tanuki: Pon's Summer PS5 store.playstation.com en-ca",
+    "Prinny Party: Going Overboard PS5 store.playstation.com en-ca",
+    "Skygrid Courier PS5 store.playstation.com en-ca",
+    "Sonic Pico Park PS5 store.playstation.com en-ca",
+    "Bombanana PS5 store.playstation.com en-ca"
+  ],
+  "new_games": [
+    {
+      "title": "The Binding of Isaac: Repentance + Online",
+      "category": "dup",
+      "scale": "Indie",
+      "genre": "Roguelike shooter",
+      "release_date": null,
+      "ps_store_url": null,
+      "metacritic_url": "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/critic-reviews/?platform=playstation-5",
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.metacritic.com/game/the-binding-of-isaac-repentance-plus-online/critic-reviews/?platform=playstation-5",
+        "https://store.playstation.com/en-ca/concept/10002630"
+      ],
+      "note": "Online update/edition of The Binding of Isaac: Repentance, which already has a PS5 release (store page dated 2021); not a 2025/2026 PS5 debut."
+    },
+    {
+      "title": "Jaden Industries: Cozy Automation Puzzler",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Automation puzzle",
+      "release_date": "2026-11-23",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-11plus-ps5-and-ps-plus-games-are-coming-out-next-week-23rd-29th-november"
+      ],
+      "note": "Listed by Push Square for PS5 on 2026-11-23; I could not find a PlayStation Store page, so the PS5 release is unconfirmed by the store."
+    },
+    {
+      "title": "Raccoin: Chaos Max Edition",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Roguelike deckbuilder",
+      "release_date": "2026-11-10",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-13plus-ps5-games-are-coming-out-this-week-9th-15th-november"
+      ],
+      "note": "Catch-up. Date from the Push Square weekly guide; en-ca store link not found."
+    },
+    {
+      "title": "Tanuki: Pon's Summer",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Delivery adventure",
+      "release_date": "2026-11-10",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-13plus-ps5-games-are-coming-out-this-week-9th-15th-november"
+      ],
+      "note": "Catch-up. Date from the Push Square weekly guide; en-ca store link not found."
+    },
+    {
+      "title": "Prinny Party: Going Overboard",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Party game",
+      "release_date": "2026-11-11",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-13plus-ps5-games-are-coming-out-this-week-9th-15th-november"
+      ],
+      "note": "Catch-up. Date from the Push Square weekly guide; en-ca store link not found."
+    },
+    {
+      "title": "Skygrid Courier",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Physics action puzzler",
+      "release_date": "2026-11-11",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-13plus-ps5-games-are-coming-out-this-week-9th-15th-november"
+      ],
+      "note": "Catch-up. Date from the Push Square weekly guide; en-ca store link not found."
+    },
+    {
+      "title": "Sonic Pico Park",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Co-op puzzle platformer",
+      "release_date": "2026-11-12",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-13plus-ps5-games-are-coming-out-this-week-9th-15th-november"
+      ],
+      "note": "Catch-up. Date from the Push Square weekly guide; en-ca store link not found."
+    },
+    {
+      "title": "Bombanana",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Co-op puzzle",
+      "release_date": "2026-11-13",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-13plus-ps5-games-are-coming-out-this-week-9th-15th-november"
+      ],
+      "note": "Catch-up. Date from the Push Square weekly guide; en-ca store link not found."
+    }
+  ],
+  "updates": [],
+  "flyer_prices": [],
+  "events": [
+    {
+      "name": "PlayStation Black Friday 2026",
+      "start": "2026-11-16",
+      "end": "2026-12-03",
+      "formats": ["digital"],
+      "special": true,
+      "evidence": [
+        "https://mobilesyrup.com/2026/11/16/playstation-black-friday-2026-deals/"
+      ]
+    }
+  ]
+}
