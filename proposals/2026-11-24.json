@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-24",
+  "searches": [
+    "PlayStation Blog new PS5 games this week November 24 2026",
+    "new PS5 games released November 23 2026",
+    "PlayStation Store Canada new releases PS5 November 2026",
+    "Skin Deep PS5 release date PlayStation Store",
+    "Gothic 3 Classic PS5 PlayStation Store",
+    "Supermarket Simulator PS5 PlayStation Store Canada"
+  ],
+  "new_games": [
+    {
+      "title": "Gothic 3 Classic",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Open-world RPG",
+      "release_date": "2026-11-24",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10009603",
+      "metacritic_url": null,
+      "deku_url": "https://www.dekudeals.com/items/gothic-3?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10009603",
+        "https://www.dekudeals.com/items/gothic-3?format=all&country=ca&platform=all",
+        "https://www.pushsquare.com/guides/these-11plus-ps5-and-ps-plus-games-are-coming-out-this-week-23rd-29th-november"
+      ],
+      "note": "Console remaster of Gothic 3; sibling Gothic II Complete Classic is tracked separately (different game)."
+    }
+  ],
+  "updates": [
+    {
+      "id": "PS5-0388",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10017849",
+      "deku_url": "https://www.dekudeals.com/items/supermarket-simulator-857mb6wd3r?format=all&country=ca&platform=all",
+      "release_date": "2026-11-12",
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10017849",
+        "https://www.dekudeals.com/items/supermarket-simulator-857mb6wd3r?format=all&country=ca&platform=all"
+      ]
+    }
+  ],
+  "flyer_prices": [],
+  "events": []
+}
