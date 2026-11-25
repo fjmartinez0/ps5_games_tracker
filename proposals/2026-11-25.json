@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-25",
+  "searches": [
+    "PlayStation Blog new PS5 games this week November 24 2026",
+    "PS5 games released November 25 2026",
+    "new PS5 releases this week November 2026 Push Square",
+    "PS5 PS4 games coming out this week 23rd-29th November",
+    "Trepang2 PS5 release date PlayStation Store",
+    "Cricket 26 The Official Game of the Ashes PS5 release date",
+    "dekudeals Ranger's Path National Park Simulator PS5",
+    "dekudeals VOID/BREAKER PS5",
+    "dekudeals Keeper PS5 Double Fine",
+    "store.playstation.com en-ca Screamer PS5"
+  ],
+  "new_games": [
+    {
+      "title": "Cricket 26 - The Official Game of the Ashes",
+      "category": "sports",
+      "scale": "AA",
+      "genre": "Cricket simulation",
+      "release_date": "2025-11-19",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": ["https://www.dekudeals.com/items/cricket-26-the-official-game-of-the-ashes"],
+      "note": "Real-sport title; recorded as excluded so it is not proposed again."
+    }
+  ],
+  "updates": [
+    {
+      "id": "PS5-0256",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10012598",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10012598"]
+    },
+    {
+      "id": "PS5-0393",
+      "deku_url": "https://www.dekudeals.com/items/ranger-s-path-national-park-simulator?format=all&country=ca&platform=all",
+      "evidence": ["https://www.dekudeals.com/items/ranger-s-path-national-park-simulator?format=all&country=ca&platform=all"]
+    }
+  ],
+  "flyer_prices": [],
+  "events": []
+}
