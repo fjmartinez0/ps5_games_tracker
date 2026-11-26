@@ -794,7 +794,7 @@
    "kind": "sale",
    "changed_on": "2026-11-26",
    "change": "deeper",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0165",
@@ -809,7 +809,7 @@
    "kind": "sale",
    "changed_on": "2026-10-18",
    "change": "opened",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0165",
@@ -824,7 +824,7 @@
    "kind": "sale",
    "changed_on": "2026-11-26",
    "change": "deeper",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0166",
@@ -3689,7 +3689,7 @@
    "kind": "sale",
    "changed_on": "2026-11-26",
    "change": "opened",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0181",
