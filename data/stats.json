@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25",
+ "generated_at": "2026-11-26",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -8,10 +8,10 @@
  ],
  "summary": {
   "digital": {
-   "games": 194,
+   "games": 196,
    "first_age_median": 2.7,
    "first_pct_median": 20.0,
-   "within_3_months": 105,
+   "within_3_months": 106,
    "deepest": {
     "game_id": "PS5-0164",
     "title": "The Knightling",
@@ -22,8 +22,8 @@
    "buckets": [
     {
      "label": "0–3 Months",
-     "median": 20,
-     "games": 105
+     "median": 20.0,
+     "games": 106
     },
     {
      "label": "3–6 Months",
@@ -32,8 +32,8 @@
     },
     {
      "label": "6–12 Months",
-     "median": 40.0,
-     "games": 122
+     "median": 40,
+     "games": 123
     },
     {
      "label": "12+ Months",
@@ -72,8 +72,8 @@
     },
     {
      "label": "12+ Months",
-     "median": 33.5,
-     "games": 46
+     "median": 34,
+     "games": 47
     }
    ]
   }
@@ -240,28 +240,7 @@
     "digital"
    ],
    "digital": {
-    "games": 133,
-    "median": 37
-   },
-   "disc": {
-    "games": 0,
-    "median": null
-   }
-  },
-  {
-   "id": "PLAYSTATIONS",
-   "name": "PlayStation Store Black Friday 2026",
-   "start": "2026-11-04",
-   "end": "2026-11-30",
-   "special": true,
-   "expected": false,
-   "note": null,
-   "source": "https://beebom.com/playstation-stores-black-friday-2026-deals-revealed/",
-   "formats": [
-    "digital"
-   ],
-   "digital": {
-    "games": 133,
+    "games": 135,
     "median": 37
    },
    "disc": {
@@ -291,6 +270,27 @@
    }
   },
   {
+   "id": "PLAYSTATIONS",
+   "name": "PlayStation Store Black Friday 2026",
+   "start": "2026-11-16",
+   "end": "2026-11-30",
+   "special": true,
+   "expected": false,
+   "note": null,
+   "source": "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/",
+   "formats": [
+    "digital"
+   ],
+   "digital": {
+    "games": 135,
+    "median": 37
+   },
+   "disc": {
+    "games": 0,
+    "median": null
+   }
+  },
+  {
    "id": "EBGAMESBLACK",
    "name": "EB Games Black Friday 2026",
    "start": "2026-11-19",
@@ -307,8 +307,29 @@
     "median": null
    },
    "disc": {
-    "games": 52,
-    "median": 27.0
+    "games": 55,
+    "median": 27
+   }
+  },
+  {
+   "id": "EBGAMESCANAD",
+   "name": "EB Games Canada Black Friday 2026",
+   "start": "2026-11-19",
+   "end": "2026-11-30",
+   "special": true,
+   "expected": false,
+   "note": null,
+   "source": "https://mobilesyrup.com/2026/11/19/eb-games-canada-black-friday-2026-deals/",
+   "formats": [
+    "disc"
+   ],
+   "digital": {
+    "games": 0,
+    "median": null
+   },
+   "disc": {
+    "games": 0,
+    "median": null
    }
   },
   {
@@ -442,6 +463,7 @@
    "events": [
     "Black Friday",
     "EB Games Black Friday",
+    "EB Games Canada Black Friday",
     "PlayStation Black Friday",
     "PlayStation Store Black Friday",
     "PlayStation Store Black Friday Sale"
@@ -11829,7 +11851,7 @@
      35,
      45,
      60,
-     45
+     70
     ]
    },
    "first": {
@@ -11844,7 +11866,7 @@
    },
    "lowest": {
     "digital": null,
-    "disc": 39.99
+    "disc": 29.99
    },
    "launch": {
     "digital": null,
@@ -12011,13 +12033,21 @@
      "event": null,
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-26",
+     "age": 14.0,
+     "pct": 70,
+     "event": "EBGAMESBLACK",
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 45,
-      "price": 54.99,
+      "pct": 70,
+      "price": 29.99,
       "store": "Video Games Plus",
       "end": null
      }
@@ -22539,7 +22569,7 @@
      27,
      null,
      45,
-     null
+     55
     ]
    },
    "first": {
@@ -22554,7 +22584,7 @@
    },
    "lowest": {
     "digital": null,
-    "disc": 29.99
+    "disc": 24.99
    },
    "launch": {
     "digital": null,
@@ -22641,13 +22671,21 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-26",
+     "age": 13.5,
+     "pct": 55,
+     "event": "EBGAMESBLACK",
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 45,
-      "price": 29.99,
+      "pct": 55,
+      "price": 24.99,
       "store": "Video Games Plus",
       "end": null
      }
@@ -25891,7 +25929,7 @@
   "PS5-0181": {
    "buckets": {
     "digital": [
-     null,
+     20,
      null,
      null,
      null
@@ -25904,7 +25942,13 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 1.7,
+     "pct": 20,
+     "event": "PLAYSTATIONS",
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": {
      "age": 1.6,
      "pct": 13,
@@ -25914,14 +25958,23 @@
     }
    },
    "lowest": {
-    "digital": 79.99,
+    "digital": 63.99,
     "disc": 69.99
    },
    "launch": {
     "digital": 79.99,
     "disc": 79.99
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-11-26",
+     "age": 1.7,
+     "pct": 20,
+     "event": "PLAYSTATIONS",
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [
     {
      "date": "2026-11-25",
@@ -25939,6 +25992,12 @@
       "price": 69.99,
       "store": "Best Buy",
       "end": null
+     },
+     "digital": {
+      "pct": 20,
+      "price": 63.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-01"
      }
     }
    }
@@ -26279,6 +26338,14 @@
      "pct": 44,
      "event": null,
      "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 6.6,
+     "pct": 44,
+     "event": null,
+     "store": "EB Games",
      "us_pct": false
     },
     {
@@ -28289,6 +28356,14 @@
     }
    ],
    "obs_disc": [
+    {
+     "date": "2026-11-16",
+     "age": 3.4,
+     "pct": 38,
+     "event": null,
+     "store": "EB Games",
+     "us_pct": false
+    },
     {
      "date": "2026-11-16",
      "age": 3.4,
@@ -32011,7 +32086,7 @@
     "digital": [
      null,
      null,
-     null,
+     60,
      null
     ],
     "disc": [
@@ -32022,28 +32097,42 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 8.0,
+     "pct": 60,
+     "event": "PLAYSTATIONS",
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": null
    },
    "lowest": {
-    "digital": null,
+    "digital": 31.99,
     "disc": null
    },
    "launch": {
-    "digital": null,
+    "digital": 79.99,
     "disc": null
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-11-26",
+     "age": 8.0,
+     "pct": 60,
+     "event": "PLAYSTATIONS",
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 60,
+      "price": 31.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-01"
+     }
     }
    }
   },
@@ -32390,6 +32479,14 @@
      "pct": 28,
      "event": null,
      "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-16",
+     "age": 2.0,
+     "pct": 28,
+     "event": null,
+     "store": "EB Games",
      "us_pct": false
     },
     {
@@ -34747,7 +34844,7 @@
     "disc": [
      25,
      40,
-     30,
+     55,
      null
     ]
    },
@@ -34769,7 +34866,7 @@
    },
    "lowest": {
     "digital": 46.74,
-    "disc": 59.99
+    "disc": 44.99
    },
    "launch": {
     "digital": 93.49,
@@ -35777,13 +35874,21 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-26",
+     "age": 9.9,
+     "pct": 55,
+     "event": "EBGAMESBLACK",
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 30,
-      "price": 69.99,
+      "pct": 55,
+      "price": 44.99,
       "store": "PNP Games",
       "end": null
      }
@@ -37654,13 +37759,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 11,
-      "price": 23.99,
-      "store": "PlayStation Store",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
