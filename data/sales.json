@@ -809,7 +809,7 @@
    "kind": "sale",
    "changed_on": "2026-11-27",
    "change": "deeper",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0165",
