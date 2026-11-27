@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-26",
+ "generated_at": "2026-11-27",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -43,10 +43,10 @@
    ]
   },
   "disc": {
-   "games": 120,
+   "games": 121,
    "first_age_median": 4.0,
-   "first_pct_median": 20.0,
-   "within_3_months": 44,
+   "first_pct_median": 20,
+   "within_3_months": 45,
    "deepest": {
     "game_id": "PS5-0100",
     "title": "Sid Meier's Civilization VII",
@@ -57,8 +57,8 @@
    "buckets": [
     {
      "label": "0–3 Months",
-     "median": 23.0,
-     "games": 44
+     "median": 23,
+     "games": 45
     },
     {
      "label": "3–6 Months",
@@ -67,13 +67,13 @@
     },
     {
      "label": "6–12 Months",
-     "median": 30,
+     "median": 31,
      "games": 89
     },
     {
      "label": "12+ Months",
-     "median": 34,
-     "games": 47
+     "median": 35.0,
+     "games": 48
     }
    ]
   }
@@ -307,8 +307,8 @@
     "median": null
    },
    "disc": {
-    "games": 55,
-    "median": 27
+    "games": 61,
+    "median": 28
    }
   },
   {
@@ -6043,7 +6043,7 @@
      null,
      15,
      38,
-     10
+     20
     ]
    },
    "first": {
@@ -6216,6 +6216,14 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-27",
+     "age": 15.7,
+     "pct": 20,
+     "event": "EBGAMESBLACK",
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -6225,6 +6233,12 @@
       "price": 26.74,
       "store": "PlayStation Store",
       "end": "2026-12-01"
+     },
+     "disc": {
+      "pct": 20,
+      "price": 51.99,
+      "store": "Video Games Plus",
+      "end": null
      }
     }
    }
@@ -14389,7 +14403,7 @@
      27,
      null,
      27,
-     null
+     55
     ]
    },
    "first": {
@@ -14410,7 +14424,7 @@
    },
    "lowest": {
     "digital": 32.09,
-    "disc": 39.99
+    "disc": 24.99
    },
    "launch": {
     "digital": 53.49,
@@ -14498,13 +14512,21 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-27",
+     "age": 13.1,
+     "pct": 55,
+     "event": "EBGAMESBLACK",
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 27,
-      "price": 39.99,
+      "pct": 55,
+      "price": 24.99,
       "store": "PNP Games",
       "end": null
      }
@@ -17503,13 +17525,21 @@
      "event": null,
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-27",
+     "age": 17.9,
+     "pct": 58,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 33,
-      "price": 39.99,
+      "pct": 58,
+      "price": 24.99,
       "store": "Best Buy",
       "end": null
      }
@@ -23214,7 +23244,7 @@
      null,
      null,
      20,
-     10
+     20
     ]
    },
    "first": {
@@ -23339,17 +23369,24 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-27",
+     "age": 17.4,
+     "pct": 20,
+     "event": "EBGAMESBLACK",
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 20,
+      "price": 51.99,
+      "store": "Video Games Plus",
+      "end": null
+     }
     }
    }
   },
@@ -30508,7 +30545,7 @@
      null
     ],
     "disc": [
-     null,
+     36,
      null,
      null,
      null
@@ -30522,11 +30559,17 @@
      "store": "PlayStation Store",
      "us_pct": false
     },
-    "disc": null
+    "disc": {
+     "age": 2.1,
+     "pct": 36,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
+     "us_pct": false
+    }
    },
    "lowest": {
     "digital": 53.59,
-    "disc": 69.99
+    "disc": 44.99
    },
    "launch": {
     "digital": 66.99,
@@ -30542,16 +30585,24 @@
      "us_pct": false
     }
    ],
-   "obs_disc": [],
+   "obs_disc": [
+    {
+     "date": "2026-11-27",
+     "age": 2.1,
+     "pct": 36,
+     "event": "EBGAMESBLACK",
+     "store": "Best Buy",
+     "us_pct": false
+    }
+   ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 36,
+      "price": 44.99,
+      "store": "Best Buy",
+      "end": null
+     }
     }
    }
   },
@@ -31794,7 +31845,7 @@
     "disc": [
      null,
      27,
-     27,
+     55,
      null
     ]
    },
@@ -31816,7 +31867,7 @@
    },
    "lowest": {
     "digital": 40.11,
-    "disc": 39.95
+    "disc": 24.99
    },
    "launch": {
     "digital": 53.49,
@@ -31888,13 +31939,21 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-11-27",
+     "age": 9.0,
+     "pct": 55,
+     "event": "EBGAMESBLACK",
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 27,
-      "price": 39.99,
+      "pct": 55,
+      "price": 24.99,
       "store": "PNP Games",
       "end": null
      }

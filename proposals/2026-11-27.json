@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-27",
+  "searches": [
+    "PlayStation Blog new PS5 games releasing this week November 27 2026",
+    "new PS5 games released November 26 2026",
+    "PS5 new releases this week Push Square November 2026",
+    "PS5 games out this week 23rd-29th November 2026",
+    "Gematsu PS5 release November 26 2026 launch trailer \"now available\"",
+    "Arkheron PS5 release date November 27 2026",
+    "Feral Road PS5 November 26 2026 store.playstation.com",
+    "Way of the Hunter 2 PS5 release date November 2026",
+    "Reshine PS5 release November 26 2026",
+    "\"The Spectrum Retreat Redux\" store.playstation.com en-ca",
+    "Arkheron PS5 store.playstation.com concept",
+    "Taxi Chaos 2 PS5 release date",
+    "Skin Deep PS5 store.playstation.com en-ca",
+    "Skygrid Courier PS5 store.playstation.com",
+    "Raccoin Chaos Max Edition PS5 store.playstation.com",
+    "dekudeals Faraway PS5 items"
+  ],
+  "new_games": [
+    {
+      "title": "The Spectrum Retreat: Redux",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Puzzle thriller",
+      "release_date": "2026-11-26",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10021069",
+      "metacritic_url": null,
+      "deku_url": "https://www.dekudeals.com/items/the-spectrum-retreat-redux?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.keengamer.com/articles/news/the-spectrum-retreat-redux-launches-november-26/",
+        "https://store.playstation.com/en-ca/concept/10021069",
+        "https://www.dekudeals.com/items/the-spectrum-retreat-redux?format=all&country=ca&platform=all"
+      ],
+      "note": "Rebuilt version of the 2018 PS4 game; PS5 Redux launched 2026-11-26 at CA$17.49."
+    },
+    {
+      "title": "Arkheron Early Access",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Action PvP",
+      "release_date": "2026-11-27",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10016490",
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10016490",
+        "https://playday.one/2026/11/11/arkheron-details-pricing-friend-pass-system/"
+      ],
+      "note": "Paid early access (US$24.99 per Playday, free opening weekend Nov 27-29); the PS Store page shows no price, so verify it is not free-to-play."
+    }
+  ],
+  "updates": [
+    {"id": "PS5-0406", "ps_store_url": "https://store.playstation.com/en-ca/concept/10020901", "deku_url": null, "release_date": "2026-11-11", "evidence": ["https://store.playstation.com/en-ca/concept/10020901"]},
+    {"id": "PS5-0403", "ps_store_url": "https://store.playstation.com/en-ca/concept/10018482", "deku_url": null, "release_date": "2026-11-10", "evidence": ["https://store.playstation.com/en-ca/concept/10018482"]}
+  ],
+  "flyer_prices": [],
+  "events": []
+}
