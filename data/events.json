@@ -117,8 +117,8 @@
   "expected": false
  },
  {
-  "id": "EBGAMESBLACK",
-  "name": "EB Games Black Friday 2026",
+  "id": "EBGAMESCANAD",
+  "name": "EB Games Canada Black Friday 2026",
   "start": "2026-11-19",
   "end": "2026-11-30",
   "special": true,
@@ -129,8 +129,8 @@
   "expected": false
  },
  {
-  "id": "EBGAMESCANAD",
-  "name": "EB Games Canada Black Friday 2026",
+  "id": "EBGAMESBLACK",
+  "name": "EB Games Black Friday 2026",
   "start": "2026-11-19",
   "end": "2026-11-30",
   "special": true,
