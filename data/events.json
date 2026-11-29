@@ -93,18 +93,6 @@
   "expected": false
  },
  {
-  "id": "PLAYSTATIONB",
-  "name": "PlayStation Black Friday 2026",
-  "start": "2026-11-16",
-  "end": "2026-12-03",
-  "special": true,
-  "formats": [
-   "digital"
-  ],
-  "source": "https://mobilesyrup.com/2026/11/16/playstation-black-friday-2026-deals/",
-  "expected": false
- },
- {
   "id": "PLAYSTATIONS",
   "name": "PlayStation Store Black Friday 2026",
   "start": "2026-11-16",
@@ -112,6 +100,19 @@
   "special": true,
   "formats": [
    "digital"
+  ],
+  "source": "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/",
+  "expected": false
+ },
+ {
+  "id": "PLAYSTATIONB",
+  "name": "PlayStation Black Friday 2026",
+  "start": "2026-11-16",
+  "end": "2026-11-30",
+  "special": true,
+  "formats": [
+   "digital",
+   "disc"
   ],
   "source": "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/",
   "expected": false
