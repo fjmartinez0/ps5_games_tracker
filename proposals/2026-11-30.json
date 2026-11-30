@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-30",
+  "searches": [
+    "PlayStation Blog new PS5 games this week November 30 2026",
+    "new PS5 games released November 29 2026",
+    "PlayStation Store Canada new releases PS5 December 2026",
+    "PlayStation Store Cyber Monday sale 2026 Canada dates",
+    "MobileSyrup Walmart Canada EB Games PS5 deals this week",
+    "GrimKeep PS5 PlayStation Store",
+    "Winx Club: Moonlight Quest PS5 release date PlayStation Store",
+    "dekudeals Keeper Double Fine PS5",
+    "dekudeals Screamer 2026 PS5 Milestone",
+    "dekudeals Yakuza Kiwami 3 & Dark Ties PS5",
+    "dekudeals My Hero Academia: All's Justice PS5"
+  ],
+  "new_games": [
+    {
+      "title": "GrimKeep",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Roguelite dice-builder",
+      "release_date": "2026-11-30",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10014269",
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10014269",
+        "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
+        "https://www.pushsquare.com/games/ps5/grimkeep"
+      ],
+      "note": "Resolution Games (Demeo); CA store lists $19.99, release 30/11/2026."
+    },
+    {
+      "title": "Winx Club: Moonlight Quest",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Open-world adventure",
+      "release_date": "2026-11-30",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
+        "https://www.gematsu.com/games/winx-club-moonlight-quest"
+      ],
+      "note": "Balio Studio. Date comes from the Push Square weekly guide; I found no PS Store page to open."
+    }
+  ],
+  "updates": [
+    {
+      "id": "PS5-0293",
+      "deku_url": "https://www.dekudeals.com/items/my-hero-academia-all-s-justice?format=all&country=ca&platform=all",
+      "evidence": ["https://www.dekudeals.com/items/my-hero-academia-all-s-justice?format=all&country=ca&platform=all"]
+    }
+  ],
+  "flyer_prices": [],
+  "events": [
+    {
+      "name": "PlayStation Black Friday 2026",
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "formats": ["digital", "disc"],
+      "special": true,
+      "evidence": [
+        "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/",
+        "https://mobilesyrup.com/2026/11/16/playstation-black-friday-2026-deals/"
+      ]
+    }
+  ]
+}

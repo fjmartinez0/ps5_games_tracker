@@ -3182,21 +3182,6 @@
    "alerted": false
   },
   {
-   "game_id": "PS5-0205",
-   "format": "disc",
-   "store": "EB Games",
-   "baseline": 79.99,
-   "price": 54.99,
-   "pct": 31,
-   "start": "2026-11-21",
-   "end": "2026-11-29",
-   "lowest_before": 54.99,
-   "kind": "sale",
-   "changed_on": "2026-11-21",
-   "change": "opened",
-   "alerted": false
-  },
-  {
    "game_id": "PS5-0206",
    "format": "disc",
    "store": "EB Games",
@@ -6586,6 +6571,22 @@
    "change": "opened",
    "alerted": false,
    "ended": "2026-11-26"
+  },
+  {
+   "game_id": "PS5-0205",
+   "format": "disc",
+   "store": "EB Games",
+   "baseline": 79.99,
+   "price": 54.99,
+   "pct": 31,
+   "start": "2026-11-21",
+   "end": "2026-11-29",
+   "lowest_before": 54.99,
+   "kind": "sale",
+   "changed_on": "2026-11-21",
+   "change": "opened",
+   "alerted": false,
+   "ended": "2026-11-29"
   }
  ]
 }

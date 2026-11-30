@@ -8420,3 +8420,5 @@
 {"date": "2026-11-29", "format": "disc", "game_id": "PS5-0039", "price": 44.99, "regular": 64.99, "store": "Video Games Plus"}
 {"date": "2026-11-29", "format": "disc", "game_id": "PS5-0051", "price": 32.99, "regular": 99.99, "store": "Best Buy"}
 {"date": "2026-11-29", "format": "disc", "game_id": "PS5-0103", "price": 39.99, "regular": 49.99, "store": "Video Games Plus"}
+{"date": "2026-11-30", "format": "digital", "game_id": "PS5-0402", "price": 15.99, "regular": 15.99, "sale_end": null, "store": "PlayStation Store"}
+{"date": "2026-11-30", "format": "digital", "game_id": "PS5-0411", "price": 19.99, "regular": 19.99, "sale_end": null, "store": "PlayStation Store"}

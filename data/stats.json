@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29",
+ "generated_at": "2026-11-30",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -29089,8 +29089,8 @@
      "disc": {
       "pct": 31,
       "price": 54.99,
-      "store": "EB Games",
-      "end": "2026-11-29"
+      "store": "Best Buy",
+      "end": null
      }
     }
    }
