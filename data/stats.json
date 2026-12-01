@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -8,10 +8,10 @@
  ],
  "summary": {
   "digital": {
-   "games": 196,
-   "first_age_median": 2.7,
+   "games": 202,
+   "first_age_median": 2.6,
    "first_pct_median": 20.0,
-   "within_3_months": 106,
+   "within_3_months": 110,
    "deepest": {
     "game_id": "PS5-0164",
     "title": "The Knightling",
@@ -23,17 +23,17 @@
     {
      "label": "0–3 Months",
      "median": 20.0,
-     "games": 106
+     "games": 110
     },
     {
      "label": "3–6 Months",
-     "median": 30.0,
-     "games": 114
+     "median": 30,
+     "games": 115
     },
     {
      "label": "6–12 Months",
      "median": 40,
-     "games": 123
+     "games": 127
     },
     {
      "label": "12+ Months",
@@ -43,10 +43,10 @@
    ]
   },
   "disc": {
-   "games": 122,
-   "first_age_median": 4.0,
-   "first_pct_median": 20.5,
-   "within_3_months": 45,
+   "games": 123,
+   "first_age_median": 3.9,
+   "first_pct_median": 21,
+   "within_3_months": 46,
    "deepest": {
     "game_id": "PS5-0100",
     "title": "Sid Meier's Civilization VII",
@@ -57,18 +57,18 @@
    "buckets": [
     {
      "label": "0–3 Months",
-     "median": 23,
-     "games": 45
+     "median": 23.5,
+     "games": 46
     },
     {
      "label": "3–6 Months",
-     "median": 28.0,
-     "games": 52
+     "median": 28,
+     "games": 53
     },
     {
      "label": "6–12 Months",
-     "median": 30.5,
-     "games": 90
+     "median": 31,
+     "games": 91
     },
     {
      "label": "12+ Months",
@@ -198,8 +198,8 @@
     "digital"
    ],
    "digital": {
-    "games": 53,
-    "median": 30
+    "games": 54,
+    "median": 30.0
    },
    "disc": {
     "games": 0,
@@ -219,8 +219,8 @@
     "digital"
    ],
    "digital": {
-    "games": 81,
-    "median": 35
+    "games": 82,
+    "median": 36.0
    },
    "disc": {
     "games": 0,
@@ -240,8 +240,8 @@
     "digital"
    ],
    "digital": {
-    "games": 135,
-    "median": 37
+    "games": 136,
+    "median": 38.5
    },
    "disc": {
     "games": 0,
@@ -261,8 +261,8 @@
     "digital"
    ],
    "digital": {
-    "games": 135,
-    "median": 37
+    "games": 136,
+    "median": 38.5
    },
    "disc": {
     "games": 0,
@@ -287,8 +287,8 @@
     "median": null
    },
    "disc": {
-    "games": 75,
-    "median": 31
+    "games": 76,
+    "median": 31.0
    }
   },
   {
@@ -5242,18 +5242,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 15.4,
+     "pct": 30,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 60
-    },
-    "basis": {
-     "digital": "own"
+    "on_sale": {
+     "digital": {
+      "pct": 30,
+      "price": 55.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -6008,18 +6015,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 16.6,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 25
-    },
-    "basis": {
-     "digital": "own"
+    "on_sale": {
+     "digital": {
+      "pct": 20,
+      "price": 42.79,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -11198,7 +11212,7 @@
      null,
      null,
      null,
-     55
+     60
     ],
     "disc": [
      null,
@@ -11218,7 +11232,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 15.07,
+    "digital": 13.39,
     "disc": null
    },
    "launch": {
@@ -11233,18 +11247,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 17.5,
+     "pct": 60,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 60,
+      "price": 13.39,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -12553,18 +12574,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 19.5,
+     "pct": 75,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 75,
+      "price": 6.74,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -15311,6 +15339,14 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 16.3,
+     "pct": 40,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -15338,6 +15374,12 @@
       "price": 39.99,
       "store": "Video Games Plus",
       "end": null
+     },
+     "digital": {
+      "pct": 40,
+      "price": 16.19,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -17384,13 +17426,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 20,
-      "price": 39.99,
-      "store": "Video Games Plus",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -18559,6 +18602,14 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 14.8,
+     "pct": 50,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -18634,6 +18685,12 @@
       "price": 29.99,
       "store": "Video Games Plus",
       "end": null
+     },
+     "digital": {
+      "pct": 50,
+      "price": 39.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -19921,18 +19978,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 15.1,
+     "pct": 42,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 42,
+      "price": 46.39,
+      "store": "PlayStation Store",
+      "end": "2026-12-15"
+     }
     }
    }
   },
@@ -20039,6 +20103,14 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 13.7,
+     "pct": 40,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -20060,14 +20132,13 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 20
-    },
-    "basis": {
-     "digital": "own"
+    "on_sale": {
+     "digital": {
+      "pct": 40,
+      "price": 20.09,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -20825,7 +20896,7 @@
      30,
      35,
      40,
-     50
+     60
     ],
     "disc": [
      null,
@@ -20845,7 +20916,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 9.99,
+    "digital": 7.99,
     "disc": 39.99
    },
    "launch": {
@@ -20924,18 +20995,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 18.1,
+     "pct": 60,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 60,
+      "price": 7.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -21058,7 +21136,7 @@
      null,
      null,
      null,
-     75
+     80
     ],
     "disc": [
      null,
@@ -21078,7 +21156,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 6.74,
+    "digital": 5.39,
     "disc": null
    },
    "launch": {
@@ -21093,18 +21171,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 14.9,
+     "pct": 80,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 80,
+      "price": 5.39,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -21858,7 +21943,7 @@
      null,
      30,
      38,
-     42
+     45
     ],
     "disc": [
      null,
@@ -21884,7 +21969,7 @@
     }
    },
    "lowest": {
-    "digital": 19.42,
+    "digital": 18.41,
     "disc": 39.99
    },
    "launch": {
@@ -21928,6 +22013,14 @@
      "date": "2026-09-23",
      "age": 17.9,
      "pct": 42,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 20.2,
+     "pct": 45,
      "event": null,
      "store": "PlayStation Store",
      "us_pct": false
@@ -21982,6 +22075,12 @@
       "price": 39.99,
       "store": "PNP Games",
       "end": null
+     },
+     "digital": {
+      "pct": 45,
+      "price": 18.41,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -22537,18 +22636,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 19.3,
+     "pct": 50,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 50,
+      "price": 26.74,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -29076,6 +29182,14 @@
      "event": "PLAYSTATIONB",
      "store": "EB Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 4.8,
+     "pct": 13,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -29300,7 +29414,7 @@
     "digital": [
      null,
      null,
-     10,
+     20,
      null
     ],
     "disc": [
@@ -29321,7 +29435,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 84.14,
+    "digital": 74.79,
     "disc": 99.99
    },
    "launch": {
@@ -29336,18 +29450,25 @@
      "event": null,
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 9.3,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 20,
+      "price": 74.79,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -29512,7 +29633,7 @@
    "buckets": {
     "digital": [
      null,
-     25,
+     30,
      null,
      null
     ],
@@ -29534,7 +29655,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 20.24,
+    "digital": 18.89,
     "disc": null
    },
    "launch": {
@@ -29549,18 +29670,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 4.3,
+     "pct": 30,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 30,
+      "price": 18.89,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -29625,7 +29753,7 @@
     "digital": [
      null,
      null,
-     null,
+     35,
      null
     ],
     "disc": [
@@ -29636,28 +29764,42 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 8.9,
+     "pct": 35,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": null
    },
    "lowest": {
-    "digital": 26.99,
+    "digital": 17.54,
     "disc": null
    },
    "launch": {
     "digital": 26.99,
     "disc": null
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-12-01",
+     "age": 8.9,
+     "pct": 35,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 35,
+      "price": 17.54,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -29730,6 +29872,14 @@
      "age": 8.5,
      "pct": 35,
      "event": "OCT26",
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 9.8,
+     "pct": 35,
+     "event": null,
      "store": "PlayStation Store",
      "us_pct": false
     }
@@ -29871,6 +30021,12 @@
       "price": 49.99,
       "store": "Best Buy",
       "end": null
+     },
+     "digital": {
+      "pct": 35,
+      "price": 51.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -32186,7 +32342,7 @@
     "digital": [
      null,
      null,
-     null,
+     35,
      null
     ],
     "disc": [
@@ -32197,28 +32353,42 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 7.1,
+     "pct": 35,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": null
    },
    "lowest": {
-    "digital": 53.49,
+    "digital": 34.76,
     "disc": 44.99
    },
    "launch": {
     "digital": 53.49,
     "disc": 44.99
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-12-01",
+     "age": 7.1,
+     "pct": 35,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 35,
+      "price": 34.76,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -32227,7 +32397,7 @@
     "digital": [
      15,
      30,
-     35,
+     40,
      null
     ],
     "disc": [
@@ -32248,7 +32418,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 12.99,
+    "digital": 11.99,
     "disc": 39.99
    },
    "launch": {
@@ -32295,18 +32465,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 8.2,
+     "pct": 40,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 40,
+      "price": 11.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -32395,7 +32572,7 @@
     "digital": [
      null,
      20,
-     null,
+     20,
      null
     ],
     "disc": [
@@ -32437,6 +32614,14 @@
      "event": null,
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 9.0,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -32456,6 +32641,12 @@
       "price": 39.99,
       "store": "PNP Games",
       "end": null
+     },
+     "digital": {
+      "pct": 20,
+      "price": 23.19,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -32798,7 +32989,7 @@
     "digital": [
      25,
      35,
-     35,
+     40,
      null
     ],
     "disc": [
@@ -32825,7 +33016,7 @@
     }
    },
    "lowest": {
-    "digital": 43.54,
+    "digital": 40.19,
     "disc": 64.99
    },
    "launch": {
@@ -32872,6 +33063,14 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 8.7,
+     "pct": 40,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -32891,6 +33090,12 @@
       "price": 64.99,
       "store": "Video Games Plus",
       "end": null
+     },
+     "digital": {
+      "pct": 40,
+      "price": 40.19,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -33867,41 +34072,150 @@
   "PS5-0293": {
    "buckets": {
     "digital": [
-     null,
-     null,
-     null,
+     20,
+     40,
+     50,
      null
     ],
     "disc": [
-     null,
-     null,
-     null,
+     31,
+     50,
+     50,
      null
     ]
    },
    "first": {
-    "digital": null,
-    "disc": null
+    "digital": {
+     "age": 1.5,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    "disc": {
+     "age": 1.3,
+     "pct": 31,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
+    }
    },
    "lowest": {
-    "digital": null,
-    "disc": null
+    "digital": 39.99,
+    "disc": 39.99
    },
    "launch": {
-    "digital": null,
-    "disc": null
+    "digital": 79.99,
+    "disc": 79.99
    },
-   "obs_digital": [],
-   "obs_disc": [],
-   "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
+   "obs_digital": [
+    {
+     "date": "2026-03-25",
+     "age": 1.5,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     },
-    "basis": {
-     "digital": "typical"
+    {
+     "date": "2026-05-27",
+     "age": 3.6,
+     "pct": 34,
+     "event": "DOP26",
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-07-15",
+     "age": 5.2,
+     "pct": 40,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-09-09",
+     "age": 7.1,
+     "pct": 40,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-10-21",
+     "age": 8.4,
+     "pct": 40,
+     "event": "OCT26",
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-30",
+     "age": 9.8,
+     "pct": 50,
+     "event": "PLAYSTATIONS",
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
+   "obs_disc": [
+    {
+     "date": "2026-03-19",
+     "age": 1.3,
+     "pct": 31,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-03-19",
+     "age": 1.3,
+     "pct": 31,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-06-23",
+     "age": 4.5,
+     "pct": 50,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-07-07",
+     "age": 5.0,
+     "pct": 31,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-07-07",
+     "age": 5.0,
+     "pct": 31,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-11-26",
+     "age": 9.6,
+     "pct": 50,
+     "event": "PLAYSTATIONB",
+     "store": "Video Games Plus",
+     "us_pct": false
+    }
+   ],
+   "next_expected": {
+    "on_sale": {
+     "disc": {
+      "pct": 50,
+      "price": 39.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
@@ -34063,7 +34377,7 @@
     "digital": [
      null,
      20,
-     25,
+     35,
      null
     ],
     "disc": [
@@ -34090,7 +34404,7 @@
     }
    },
    "lowest": {
-    "digital": 25.11,
+    "digital": 21.76,
     "disc": 39.99
    },
    "launch": {
@@ -34121,6 +34435,14 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 8.0,
+     "pct": 35,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -34140,6 +34462,12 @@
       "price": 39.99,
       "store": "Video Games Plus",
       "end": null
+     },
+     "digital": {
+      "pct": 35,
+      "price": 21.76,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
      }
     }
    }
@@ -36002,7 +36330,7 @@
      null,
      null,
      null,
-     65
+     70
     ],
     "disc": [
      null,
@@ -36022,7 +36350,7 @@
     "disc": null
    },
    "lowest": {
-    "digital": 18.72,
+    "digital": 16.04,
     "disc": null
    },
    "launch": {
@@ -36037,18 +36365,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 19.7,
+     "pct": 70,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 70,
+      "price": 16.04,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -36390,18 +36725,25 @@
      "event": "OCT26",
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-01",
+     "age": 19.6,
+     "pct": 50,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 50,
+      "price": 23.49,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -37195,7 +37537,7 @@
   "PS5-0334": {
    "buckets": {
     "digital": [
-     null,
+     20,
      null,
      null,
      null
@@ -37208,28 +37550,42 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 1.6,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": null
    },
    "lowest": {
-    "digital": 33.49,
+    "digital": 26.79,
     "disc": null
    },
    "launch": {
     "digital": 33.49,
     "disc": null
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-12-01",
+     "age": 1.6,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 20,
+      "price": 26.79,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -37558,7 +37914,7 @@
   "PS5-0353": {
    "buckets": {
     "digital": [
-     null,
+     20,
      null,
      null,
      null
@@ -37571,28 +37927,42 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 1.1,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": null
    },
    "lowest": {
-    "digital": 39.99,
+    "digital": 31.99,
     "disc": 54.99
    },
    "launch": {
     "digital": 39.99,
     "disc": 54.99
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-12-01",
+     "age": 1.1,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 20,
+      "price": 31.99,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },
@@ -37942,7 +38312,7 @@
   "PS5-0381": {
    "buckets": {
     "digital": [
-     null,
+     20,
      null,
      null,
      null
@@ -37955,28 +38325,42 @@
     ]
    },
    "first": {
-    "digital": null,
+    "digital": {
+     "age": 1.5,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
     "disc": null
    },
    "lowest": {
-    "digital": 33.49,
+    "digital": 26.79,
     "disc": 49.99
    },
    "launch": {
     "digital": 33.49,
     "disc": 49.99
    },
-   "obs_digital": [],
+   "obs_digital": [
+    {
+     "date": "2026-12-01",
+     "age": 1.5,
+     "pct": 20,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    }
+   ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "digital": {
+      "pct": 20,
+      "price": 26.79,
+      "store": "PlayStation Store",
+      "end": "2026-12-22"
+     }
     }
    }
   },

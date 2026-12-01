@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "searches": [
+    "Dragon Quest Monsters: The Withered World PS5 release date PlayStation Store",
+    "PlayStation Blog this week's PS5 game releases December 1 2026",
+    "new PS5 games released November 30 2026",
+    "PlayStation Store Canada new releases PS5 December 2026",
+    "PS5 games out this week December 1 2026 new releases",
+    "Hela: of Mice & Magic PS5 PlayStation Store",
+    "Redstream Dispatch PS5 release",
+    "Skin Deep PS5 store.playstation.com en-ca release date",
+    "Deer & Boy PS5 store.playstation.com",
+    "STARBITES PS5 store.playstation.com",
+    "Dosa Divas PS5 store.playstation.com",
+    "ICARUS PS5 store.playstation.com standard edition",
+    "DAMON and BABY PS5 store.playstation.com",
+    "Ariana and the Elder Codex PS5 store.playstation.com",
+    "Under The Island PS5 store.playstation.com",
+    "Yakuza Kiwami 3 & Dark Ties PS5 store.playstation.com",
+    "The Legend of Heroes: Trails beyond the Horizon PS5 store.playstation.com",
+    "Skin Deep Cuddle Bunny PS5 release date PlayStation 5 version"
+  ],
+  "new_games": [
+    {
+      "title": "DRAGON QUEST MONSTERS: The Withered World",
+      "category": "game",
+      "scale": "AAA",
+      "genre": "Monster-collecting RPG",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10016414",
+      "metacritic_url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/critic-reviews/?platform=playstation-5",
+      "deku_url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10016414",
+        "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/critic-reviews/?platform=playstation-5",
+        "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world?format=all&country=ca&platform=all"
+      ],
+      "note": "Square Enix; PS5 release 2026-12-03 per PS Store; Metacritic 73 (16 reviews)."
+    },
+    {
+      "title": "Hela: of Mice & Magic",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Co-op adventure",
+      "release_date": "2026-12-01",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10012485",
+      "metacritic_url": "https://www.metacritic.com/game/hela-of-mice-and-magic/critic-reviews/?platform=playstation-5",
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10012485",
+        "https://www.metacritic.com/game/hela-of-mice-and-magic/critic-reviews/?platform=playstation-5",
+        "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-49",
+        "https://outof.games/games/calendar/2026/december/?platform=playstation"
+      ],
+      "note": "Release-day find (Knights Peak / Windup Games). Genre label is from the store blurb. Deku page not confirmed to list PS5 prices."
+    }
+  ],
+  "updates": [
+    {
+      "id": "PS5-0276",
+      "ps_store_url": "https://store.playstation.com/en-ca/product/EB0235-PPSA27895_00-DEERNBOYSTANDARD",
+      "deku_url": "https://www.dekudeals.com/items/deer-and-boy?format=all&country=ca&platform=all",
+      "evidence": [
+        "https://store.playstation.com/en-ca/product/EB0235-PPSA27895_00-DEERNBOYSTANDARD",
+        "https://www.dekudeals.com/items/deer-and-boy?format=all&country=ca&platform=all"
+      ]
+    },
+    {
+      "id": "PS5-0307",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10016591",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10016591"]
+    },
+    {
+      "id": "PS5-0294",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10015953",
+      "deku_url": "https://www.dekudeals.com/items/project-dosa?format=all&country=ca&platform=all",
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10015953",
+        "https://www.dekudeals.com/items/project-dosa?format=all&country=ca&platform=all"
+      ]
+    },
+    {
+      "id": "PS5-0281",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10013354",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10013354"]
+    },
+    {
+      "id": "PS5-0299",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10014824",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10014824"]
+    },
+    {
+      "id": "PS5-0277",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10013771",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10013771"]
+    },
+    {
+      "id": "PS5-0209",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10016637",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10016637"]
+    },
+    {
+      "id": "PS5-0275",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10015219",
+      "deku_url": "https://www.dekudeals.com/items/yakuza-kiwami-3-and-dark-ties?format=all&country=ca&platform=all",
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10015219",
+        "https://www.dekudeals.com/items/yakuza-kiwami-3-and-dark-ties?format=all&country=ca&platform=all"
+      ]
+    },
+    {
+      "id": "PS5-0200",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10012789",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10012789"]
+    }
+  ],
+  "flyer_prices": [],
+  "events": []
+}
