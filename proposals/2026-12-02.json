@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-02",
+  "searches": [
+    "Aeterna Lucis PS5 release date",
+    "Dragon Quest Monsters: The Withered World PS5 release date",
+    "PlayStation Blog new PS5 games this week December 2026",
+    "new PS5 games released December 1 2026",
+    "PlayStation Store Canada new releases PS5 December 2 2026",
+    "PS5 new releases this week December 1 2026 launch PlayStation 5 game out now",
+    "Hela: Of Mice & Magic PS5 December 1 PlayStation Store",
+    "Luma Island PS5 release December 2 2026",
+    "Luma Island store.playstation.com en-ca concept"
+  ],
+  "new_games": [
+    {
+      "title": "Aeterna Lucis",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Metroidvania",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10009959",
+      "metacritic_url": "https://www.metacritic.com/game/aeterna-lucis/critic-reviews/?platform=playstation-5",
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10009959",
+        "https://www.metacritic.com/game/aeterna-lucis/critic-reviews/?platform=playstation-5",
+        "https://www.dekudeals.com/items/aeterna-lucis?format=all&country=ca&platform=all"
+      ],
+      "note": "Release date from Deku Deals; Deku page shows PS5 as unavailable with no price yet, so deku_url left null."
+    },
+    {
+      "title": "DRAGON QUEST MONSTERS: The Withered World",
+      "category": "game",
+      "scale": "AAA",
+      "genre": "Monster-taming RPG",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10016414",
+      "metacritic_url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/critic-reviews/?platform=playstation-5",
+      "deku_url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10016414",
+        "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/critic-reviews/?platform=playstation-5",
+        "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world?format=all&country=ca&platform=all"
+      ],
+      "note": "Store page shows 3/12/2026 (dd/mm); Deku Deals and search results give Dec 3."
+    },
+    {
+      "title": "Luma Island",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Cozy farming adventure",
+      "release_date": "2026-12-02",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10013833",
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10013833",
+        "https://www.vgchartz.com/article/469452/luma-island-launches-december-2-for-ps5-and-xbox-series/",
+        "https://blog.playstation.com/2026/09/24/luma-island-is-coming-to-ps5/"
+      ],
+      "note": "PS5 version launches Dec 2 per VGChartz; store page shows 2/12/2026 (dd/mm)."
+    }
+  ],
+  "updates": [],
+  "flyer_prices": [],
+  "events": []
+}
