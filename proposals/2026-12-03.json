@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "searches": [
+    "PlayStation Blog new PS5 games this week December 3 2026",
+    "PS5 games released December 2 2026 new releases",
+    "Rayman Legends Retold PS5 PlayStation Store Canada",
+    "Aeterna Lucis PS5 release date PlayStation Store",
+    "Dragon Quest Monsters: The Withered World PS5 release",
+    "Thief: The Dark Project Remastered PS5 release date December 3",
+    "Hela: Of Mice & Magic PS5 release"
+  ],
+  "new_games": [
+    {
+      "title": "Rayman Legends Retold",
+      "category": "game",
+      "scale": "AA",
+      "genre": "2D Platformer",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10017364",
+      "metacritic_url": "https://www.metacritic.com/game/rayman-legends-retold/critic-reviews/?platform=playstation-5",
+      "deku_url": "https://www.dekudeals.com/items/rayman-legends-retold?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10017364",
+        "https://www.metacritic.com/game/rayman-legends-retold/critic-reviews/?platform=playstation-5",
+        "https://www.dekudeals.com/items/rayman-legends-retold?format=all&country=ca&platform=all"
+      ],
+      "note": "Store date shows 3/12/2026 (day/month); Deku Deals lists December 3, 2026."
+    },
+    {
+      "title": "Aeterna Lucis",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Metroidvania",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10009959",
+      "metacritic_url": "https://www.metacritic.com/game/aeterna-lucis/critic-reviews/?platform=playstation-5",
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10009959",
+        "https://www.metacritic.com/game/aeterna-lucis/critic-reviews/?platform=playstation-5",
+        "https://www.gematsu.com/2026/09/aeterna-lucis-launches-december-3",
+        "https://www.dekudeals.com/items/aeterna-lucis?format=all&country=ca&platform=all"
+      ],
+      "note": "Deku Deals page shows no PS5 price yet, so deku_url left null."
+    },
+    {
+      "title": "DRAGON QUEST MONSTERS: The Withered World",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Monster-Taming JRPG",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10016414",
+      "metacritic_url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/critic-reviews/?platform=playstation-5",
+      "deku_url": "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10016414",
+        "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/critic-reviews/?platform=playstation-5",
+        "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world?format=all&country=ca&platform=all"
+      ],
+      "note": "Store date shows 3/12/2026 (day/month); Deku Deals lists December 3, 2026."
+    },
+    {
+      "title": "Thief: The Dark Project Remastered",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Stealth Remaster",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10019830",
+      "metacritic_url": null,
+      "deku_url": "https://www.dekudeals.com/items/thief-the-dark-project-remastered?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10019830",
+        "https://www.dekudeals.com/items/thief-the-dark-project-remastered?format=all&country=ca&platform=all"
+      ],
+      "note": "Release-day find, no Metacritic page checked yet. Nightdive Studios remaster."
+    }
+  ],
+  "updates": [],
+  "flyer_prices": [],
+  "events": []
+}
