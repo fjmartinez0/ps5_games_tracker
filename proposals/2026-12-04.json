@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "searches": [
+    "PlayStation Blog new PS5 games releasing this week December 2026",
+    "PS5 games released December 3 2026",
+    "PS5 new releases December 4 2026 Push Square",
+    "store.playstation.com en-ca Dragon Quest Monsters: The Withered World PS5",
+    "store.playstation.com en-ca Edge of Memories PS5",
+    "store.playstation.com en-ca SOMBRAS negative frames PS5",
+    "Zero Hour PS5 console release date December 3 2026 store.playstation.com"
+  ],
+  "new_games": [
+    {"title": "DRAGON QUEST MONSTERS: The Withered World", "category": "game", "scale": "AAA", "genre": "Monster-collecting RPG",
+     "release_date": "2026-12-03", "ps_store_url": "https://store.playstation.com/en-ca/concept/10016414",
+     "metacritic_url": null, "deku_url": null, "eb_url": null, "walmart_url": null,
+     "evidence": ["https://store.playstation.com/en-ca/concept/10016414", "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-49", "https://www.dekudeals.com/items/dragon-quest-monsters-the-withered-world"],
+     "note": "Store lists 3/12/2026 (D/M/Y); Deku and DLCompare confirm Dec 3. Deku page showed no PS5 prices, so deku_url left null."},
+    {"title": "Edge of Memories", "category": "game", "scale": "AA", "genre": "Action RPG",
+     "release_date": "2026-12-03", "ps_store_url": null, "metacritic_url": null,
+     "deku_url": "https://www.dekudeals.com/items/edge-of-memories?format=all&country=ca&platform=all", "eb_url": null, "walmart_url": null,
+     "evidence": ["https://www.dekudeals.com/items/edge-of-memories", "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-49"],
+     "note": "NACON / Midgar Studio. Deku lists PS5 digital at PlayStation Store. Store page not found."},
+    {"title": "SOMBRAS: negative frames", "category": "game", "scale": "Indie", "genre": "Narrative horror adventure",
+     "release_date": "2026-12-03", "ps_store_url": null, "metacritic_url": null, "deku_url": null, "eb_url": null, "walmart_url": null,
+     "evidence": ["https://www.dekudeals.com/items/sombras-negative-frames", "https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-49"],
+     "note": "Deku page lists PS5 platform but no PS5 prices when fetched; store page not found."},
+    {"title": "Zero Hour", "category": "game", "scale": "Indie", "genre": "Tactical first-person shooter",
+     "release_date": "2026-12-03", "ps_store_url": null, "metacritic_url": null, "deku_url": null, "eb_url": null, "walmart_url": null,
+     "evidence": ["https://www.gamespress.com/ZERO-HOUR-LAUNCHES-ON-PLAYSTATION-5-AND-XBOX-SERIES-XS-DECEMBER-3"],
+     "note": "Console launch of PC game; $24.99 USD; PS5 store page not found."},
+    {"title": "Cronos: Lazarus", "category": "dlc", "scale": "AA", "genre": "Sci-fi survival horror",
+     "release_date": "2026-12-03", "ps_store_url": null, "metacritic_url": null, "deku_url": null, "eb_url": null, "walmart_url": null,
+     "evidence": ["https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-49"],
+     "note": "Expansion for Cronos: The New Dawn (already tracked)."},
+    {"title": "FreeStyle Football 2", "category": "sports", "scale": "AA", "genre": "5v5 football",
+     "release_date": "2026-12-03", "ps_store_url": null, "metacritic_url": null, "deku_url": null, "eb_url": null, "walmart_url": null,
+     "evidence": ["https://www.dlcompare.com/gaming-news/this-week-s-video-game-releases-december-2026-week-49"],
+     "note": "Football game, excluded as sports."}
+  ],
+  "updates": [],
+  "flyer_prices": [],
+  "events": []
+}
