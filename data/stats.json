@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04",
+ "generated_at": "2026-12-05",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -72,8 +72,8 @@
     },
     {
      "label": "12+ Months",
-     "median": 38,
-     "games": 53
+     "median": 37.0,
+     "games": 54
     }
    ]
   }
@@ -5307,7 +5307,7 @@
      33,
      44,
      56,
-     null
+     33
     ]
    },
    "first": {
@@ -5503,6 +5503,14 @@
      "pct": 56,
      "event": null,
      "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 15.2,
+     "pct": 33,
+     "event": null,
+     "store": "Best Buy",
      "us_pct": false
     }
    ],
@@ -11455,6 +11463,14 @@
      "event": "PLAYSTATIONB",
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 15.5,
+     "pct": 10,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -17386,6 +17402,14 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 14.8,
+     "pct": 78,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -17673,6 +17697,30 @@
      "pct": 58,
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 18.2,
+     "pct": 33,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 18.2,
+     "pct": 33,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 18.2,
+     "pct": 33,
+     "event": null,
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
@@ -26468,13 +26516,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 20,
-      "price": 79.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -29137,13 +29186,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 13,
-      "price": 69.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -29309,13 +29359,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 25,
-      "price": 74.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -30039,12 +30090,6 @@
    ],
    "next_expected": {
     "on_sale": {
-     "disc": {
-      "pct": 38,
-      "price": 49.99,
-      "store": "Best Buy",
-      "end": null
-     },
      "digital": {
       "pct": 35,
       "price": 51.99,
@@ -30766,13 +30811,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 36,
-      "price": 44.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -32099,6 +32145,14 @@
      "age": 9.0,
      "pct": 55,
      "event": "PLAYSTATIONB",
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-05",
+     "age": 9.2,
+     "pct": 27,
+     "event": null,
      "store": "PNP Games",
      "us_pct": false
     }
@@ -34882,13 +34936,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 36,
-      "price": 34.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
