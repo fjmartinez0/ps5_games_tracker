@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-06",
+  "searches": [
+    "Attack on Titan 3 PS5 release date PlayStation Store",
+    "PlayStation Blog new PS5 games this week December 2026",
+    "new PS5 games released December 5 2026",
+    "PS5 games coming out this week 30th November-6th December 2026 pushsquare",
+    "Walmart Canada EB Games flyer PS5 game deals December 2026 MobileSyrup",
+    "Dragon Quest Monsters: The Withered World PS5 release date December 3 2026",
+    "PS5 new releases late November 2026 November 24 25 26 27 launch PlayStation",
+    "Zero Hour PS5 PlayStation Store Canada",
+    "Redstream Dispatch PS5 game December 1 2026",
+    "BloodRush: Undying Wish PS5 release genre",
+    "Acts of Blood PS5 December 4 2026",
+    "Bleeding Nightmare PS5 December 4 2026",
+    "Sombras: Negative Frames PS5 release",
+    "Tuesday Morning game PS5 December 4 2026",
+    "PlayStation Store Canada December 2026 sale Holiday Sale dates"
+  ],
+  "new_games": [
+    {
+      "title": "Attack on Titan 3",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Action hack-and-slash",
+      "release_date": "2026-12-10",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10012189",
+      "metacritic_url": "https://www.metacritic.com/game/attack-on-titan-3/critic-reviews/?platform=playstation-5",
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10012189",
+        "https://www.gematsu.com/2026/08/attack-on-titan-3-launches-december-10"
+      ],
+      "note": "Koei Tecmo / Omega Force; PS Store CA page shows 10/12/2026 (dd/mm)."
+    },
+    {
+      "title": "BloodRush: Undying Wish",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Roguelike hack-and-slash",
+      "release_date": "2026-12-03",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10020699",
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10020699",
+        "https://outof.games/games/calendar/2026/december/?platform=playstation"
+      ],
+      "note": "Publisher Nuntius Games; en-ca page shows 3/12/2026 (dd/mm), listed Dec 3 by outof.games."
+    },
+    {
+      "title": "SOMBRAS: negative frames",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "First-person horror adventure",
+      "release_date": "2026-12-03",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.gematsu.com/2026/07/sombras-negative-frames-launches-december-3",
+        "https://outof.games/games/calendar/2026/december/?platform=playstation"
+      ],
+      "note": "Entalto Publishing / Maboroshi Artworks; PS Store CA link not verified."
+    },
+    {
+      "title": "Bleeding Nightmare",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "First-person psychological horror",
+      "release_date": "2026-12-04",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.gamespress.com/Escape-your-haunting-memories-in-Bleeding-Nightmare-coming-December-4-",
+        "https://outof.games/games/calendar/2026/december/?platform=playstation"
+      ],
+      "note": "Darkania Works / GrimTalin; press release says Dec 4 (one price tracker lists Dec 3). PS Store CA link not verified."
+    }
+  ],
+  "updates": [],
+  "flyer_prices": [],
+  "events": []
+}

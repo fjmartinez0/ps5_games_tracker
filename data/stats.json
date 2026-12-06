@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-06",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -7261,6 +7261,14 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-06",
+     "age": 13.9,
+     "pct": 28,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -11816,13 +11824,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 25,
-      "price": 59.99,
-      "store": "PNP Games",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 20
+    },
+    "basis": {
+     "digital": "own"
     }
    }
   },
@@ -13558,7 +13567,7 @@
      "disc": {
       "pct": 27,
       "price": 39.99,
-      "store": "PNP Games",
+      "store": "Video Games Plus",
       "end": null
      }
     }
@@ -19490,6 +19499,22 @@
      "event": "PLAYSTATIONB",
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-06",
+     "age": 22.2,
+     "pct": 25,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-06",
+     "age": 22.2,
+     "pct": 25,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -20752,13 +20777,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 38,
-      "price": 24.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -26299,7 +26325,7 @@
      "disc": {
       "pct": 13,
       "price": 69.99,
-      "store": "Best Buy",
+      "store": "Video Games Plus",
       "end": null
      }
     }
@@ -28717,13 +28743,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 18,
-      "price": 44.99,
-      "store": "Video Games Plus",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -28843,13 +28870,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 36,
-      "price": 44.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -30192,12 +30220,6 @@
    ],
    "next_expected": {
     "on_sale": {
-     "disc": {
-      "pct": 19,
-      "price": 64.99,
-      "store": "Best Buy",
-      "end": null
-     },
      "digital": {
       "pct": 10,
       "price": 71.99,
@@ -30741,13 +30763,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 20,
-      "price": 79.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -31350,6 +31373,14 @@
      "event": "PLAYSTATIONB",
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-06",
+     "age": 8.0,
+     "pct": 10,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -31768,7 +31799,7 @@
      "disc": {
       "pct": 11,
       "price": 79.99,
-      "store": "PNP Games",
+      "store": "Best Buy",
       "end": null
      }
     }
@@ -33621,13 +33652,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 14,
-      "price": 59.99,
-      "store": "PNP Games",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -34073,13 +34105,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 25,
-      "price": 29.99,
-      "store": "PNP Games",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
