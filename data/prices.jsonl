@@ -8711,3 +8711,6 @@
 {"date": "2026-07-23", "format": "disc", "game_id": "PS5-0420", "price": 39.99, "regular": null, "source": "deku-history", "store": "Video Games Plus"}
 {"date": "2026-12-03", "format": "digital", "game_id": "PS5-0420", "price": 26.99, "regular": null, "source": "deku-history", "store": "PlayStation Store"}
 {"date": "2026-12-06", "format": "digital", "game_id": "PS5-0424", "price": 13.49, "regular": 13.49, "sale_end": null, "store": "PlayStation Store"}
+{"date": "2026-12-07", "format": "disc", "game_id": "PS5-0238", "price": 79.99, "regular": 79.99, "store": "Best Buy"}
+{"date": "2026-12-07", "format": "disc", "game_id": "PS5-0284", "price": 49.99, "regular": 59.99, "store": "Video Games Plus"}
+{"date": "2026-12-07", "format": "digital", "game_id": "PS5-0426", "price": 12.99, "regular": 12.99, "sale_end": null, "store": "PlayStation Store"}

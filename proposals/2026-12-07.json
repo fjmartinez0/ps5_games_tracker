@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07",
+  "searches": [
+    "Attack on Titan 3 PS5 release date Metacritic",
+    "PlayStation Blog new PS5 games this week December 7 2026",
+    "PS5 games released December 6 2026 December 7 2026 new releases",
+    "PlayStation Store Canada new releases PS5 December 2026",
+    "\"December 7\" 2026 PS5 launch new game out now PlayStation",
+    "Push Square new PS5 games this week December 2026 releases",
+    "Skin Deep PS5 PlayStation Store release date",
+    "Bleeding Nightmare PS5 store.playstation.com en-ca",
+    "Zero Hour PS5 store.playstation.com en-ca concept",
+    "PlayStation Store Canada sale December 2026 Holiday Sale dates",
+    "MobileSyrup Walmart Canada EB Games PS5 game deals this week December 2026",
+    "RedFlagDeals PS5 games flyer deals December 2026 Walmart EB Games",
+    "PlayStation Store Holiday Sale 2026 start date announced PS Plus early access December",
+    "Azur Promilia PS5 release November 26 2026 PlayStation Store",
+    "Final Apex PS5 November 23 2026 PlayStation Store"
+  ],
+  "new_games": [
+    {
+      "title": "Attack on Titan 3",
+      "category": "game",
+      "scale": "AAA",
+      "genre": "Action, anime hack-and-slash",
+      "release_date": "2026-12-10",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10012189",
+      "metacritic_url": "https://www.metacritic.com/game/attack-on-titan-3/critic-reviews/?platform=playstation-5",
+      "deku_url": "https://www.dekudeals.com/items/attack-on-titan-3?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10012189",
+        "https://www.dekudeals.com/items/attack-on-titan-3?format=all&country=ca&platform=all",
+        "https://www.metacritic.com/game/attack-on-titan-3/critic-reviews/?platform=playstation-5",
+        "https://www.gematsu.com/2026/08/attack-on-titan-3-launches-december-10"
+      ],
+      "note": "Koei Tecmo/Omega Force; PS5 release Dec 10 per Deku Deals and store page; Metascore 73 (14 reviews)."
+    },
+    {
+      "title": "Final Apex",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Arcade racing",
+      "release_date": "2026-11-23",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10021354",
+      "metacritic_url": null,
+      "deku_url": null,
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10021354",
+        "https://outof.games/games/calendar/2026/november/?platform=playstation&page=2"
+      ],
+      "note": "Repixel8 Ltd; paid ($12.99) PS5 arcade racer; catch-up find."
+    }
+  ],
+  "updates": [],
+  "flyer_prices": [],
+  "events": [
+    {
+      "name": "PlayStation Black Friday 2026",
+      "start": "2026-11-16",
+      "end": "2026-11-30",
+      "formats": ["digital", "disc"],
+      "special": true,
+      "evidence": [
+        "https://blog.playstation.com/2026/11/03/playstations-black-friday-deals-2026/",
+        "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/"
+      ]
+    }
+  ]
+}

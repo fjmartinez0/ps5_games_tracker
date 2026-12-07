@@ -1727,21 +1727,6 @@
    "alerted": false
   },
   {
-   "game_id": "PS5-0238",
-   "format": "disc",
-   "store": "Best Buy",
-   "baseline": 79.99,
-   "price": 59.99,
-   "pct": 25,
-   "start": "2026-11-23",
-   "end": null,
-   "lowest_before": 59.99,
-   "kind": "sale",
-   "changed_on": "2026-11-23",
-   "change": "opened",
-   "alerted": false
-  },
-  {
    "game_id": "PS5-0023",
    "format": "disc",
    "store": "Video Games Plus",
@@ -7343,6 +7328,22 @@
    "change": "opened",
    "alerted": false,
    "ended": "2026-12-06"
+  },
+  {
+   "game_id": "PS5-0238",
+   "format": "disc",
+   "store": "Best Buy",
+   "baseline": 79.99,
+   "price": 59.99,
+   "pct": 25,
+   "start": "2026-11-23",
+   "end": null,
+   "lowest_before": 59.99,
+   "kind": "sale",
+   "changed_on": "2026-11-23",
+   "change": "opened",
+   "alerted": false,
+   "ended": "2026-12-07"
   }
  ]
 }

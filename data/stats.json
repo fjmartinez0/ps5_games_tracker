@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06",
+ "generated_at": "2026-12-07",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -277,7 +277,7 @@
    "special": true,
    "expected": false,
    "note": null,
-   "source": "https://www.iphoneincanada.ca/2026/11/16/playstation-black-friday-2026/",
+   "source": "https://blog.playstation.com/2026/11/03/playstations-black-friday-deals-2026/",
    "formats": [
     "digital",
     "disc"
@@ -31564,13 +31564,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 25,
-      "price": 59.99,
-      "store": "Best Buy",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -33759,6 +33760,14 @@
      "pct": 33,
      "event": "PLAYSTATIONB",
      "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-07",
+     "age": 8.9,
+     "pct": 17,
+     "event": null,
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
