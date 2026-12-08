@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-08",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -31462,13 +31462,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "disc": {
-      "pct": 25,
-      "price": 59.99,
-      "store": "Video Games Plus",
-      "end": null
-     }
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
     }
    }
   },
@@ -38999,6 +39000,47 @@
    "launch": {
     "digital": 79.99,
     "disc": 79.99
+   },
+   "obs_digital": [],
+   "obs_disc": [],
+   "next_expected": {
+    "event": "Holiday Sale 2026",
+    "start": "2026-12-16",
+    "expected": true,
+    "pct": {
+     "digital": 30
+    },
+    "basis": {
+     "digital": "typical"
+    }
+   }
+  },
+  "PS5-0427": {
+   "buckets": {
+    "digital": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "disc": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "first": {
+    "digital": null,
+    "disc": null
+   },
+   "lowest": {
+    "digital": 66.99,
+    "disc": null
+   },
+   "launch": {
+    "digital": 66.99,
+    "disc": null
    },
    "obs_digital": [],
    "obs_disc": [],
