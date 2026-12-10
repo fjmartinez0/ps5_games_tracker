@@ -1532,21 +1532,6 @@
    "alerted": false
   },
   {
-   "game_id": "PS5-0009",
-   "format": "disc",
-   "store": "PNP Games",
-   "baseline": 39.99,
-   "price": 29.99,
-   "pct": 25,
-   "start": "2026-11-20",
-   "end": null,
-   "lowest_before": 29.99,
-   "kind": "sale",
-   "changed_on": "2026-11-20",
-   "change": "opened",
-   "alerted": false
-  },
-  {
    "game_id": "PS5-0251",
    "format": "disc",
    "store": "Video Games Plus",
@@ -2443,6 +2428,21 @@
    "lowest_before": 39.99,
    "kind": "sale",
    "changed_on": "2026-12-06",
+   "change": "opened",
+   "alerted": false
+  },
+  {
+   "game_id": "PS5-0272",
+   "format": "disc",
+   "store": "PNP Games",
+   "baseline": 69.99,
+   "price": 64.99,
+   "pct": 7,
+   "start": "2026-12-10",
+   "end": null,
+   "lowest_before": 64.99,
+   "kind": "sale",
+   "changed_on": "2026-12-10",
    "change": "opened",
    "alerted": false
   }
@@ -7347,6 +7347,22 @@
    "change": "opened",
    "alerted": false,
    "ended": "2026-12-09"
+  },
+  {
+   "game_id": "PS5-0009",
+   "format": "disc",
+   "store": "PNP Games",
+   "baseline": 39.99,
+   "price": 29.99,
+   "pct": 25,
+   "start": "2026-11-20",
+   "end": null,
+   "lowest_before": 29.99,
+   "kind": "sale",
+   "changed_on": "2026-11-20",
+   "change": "opened",
+   "alerted": false,
+   "ended": "2026-12-10"
   }
  ]
 }

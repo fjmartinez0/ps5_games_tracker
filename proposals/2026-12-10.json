@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-10",
+  "searches": [
+    "Attack on Titan 3 PS5 release date December 10 2026",
+    "PlayStation Blog this week's new PS5 games releases December 7 2026",
+    "new PS5 games released December 9 2026",
+    "PlayStation Store Canada new releases PS5 December 10 2026",
+    "Stage Tour PS5 rhythm game store.playstation.com en-ca",
+    "Shikhondo Blue Pieta PS5 release December 10",
+    "store.playstation.com en-ca Shikhondo: Blue Pieta PS5",
+    "dekudeals.com Keeper Double Fine PS5",
+    "dekudeals.com Screamer 2026 Milestone PS5",
+    "dekudeals.com Octopath Traveler 0 PS5",
+    "store.playstation.com en-ca S.T.A.L.K.E.R. 2 Heart of Chornobyl PS5"
+  ],
+  "new_games": [
+    {
+      "title": "Attack on Titan 3",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Action, anime hack-and-slash",
+      "release_date": "2026-12-10",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10012189",
+      "metacritic_url": "https://www.metacritic.com/game/attack-on-titan-3/critic-reviews/?platform=playstation-5",
+      "deku_url": "https://www.dekudeals.com/items/attack-on-titan-3?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10012189",
+        "https://www.metacritic.com/game/attack-on-titan-3/critic-reviews/?platform=playstation-5",
+        "https://www.dekudeals.com/items/attack-on-titan-3?format=all&country=ca&platform=all"
+      ],
+      "note": "Koei Tecmo / Omega Force; Metacritic PS5 page open, no tracked entry found in games.json."
+    },
+    {
+      "title": "Stage Tour",
+      "category": "game",
+      "scale": "AA",
+      "genre": "Rhythm, plastic instruments",
+      "release_date": "2026-12-10",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10019110",
+      "metacritic_url": null,
+      "deku_url": "https://www.dekudeals.com/items/stage-tour?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://store.playstation.com/en-ca/concept/10019110",
+        "https://www.dekudeals.com/items/stage-tour?format=all&country=ca&platform=all",
+        "https://www.theclick.gg/upcoming-ps5-games-december-2026/"
+      ],
+      "note": "RedOctane Games; Deku lists PS5 release 2026-12-10 at CA$53.49 digital; no score yet."
+    },
+    {
+      "title": "Shikhondo: Blue Pieta",
+      "category": "game",
+      "scale": "Indie",
+      "genre": "Side-scrolling bullet-hell shmup",
+      "release_date": "2026-12-10",
+      "ps_store_url": null,
+      "metacritic_url": null,
+      "deku_url": "https://www.dekudeals.com/items/shikhondo-blue-pieta?format=all&country=ca&platform=all",
+      "eb_url": null,
+      "walmart_url": null,
+      "evidence": [
+        "https://www.dekudeals.com/items/shikhondo-blue-pieta?format=all&country=ca&platform=all",
+        "https://www.theclick.gg/upcoming-ps5-games-december-2026/"
+      ],
+      "note": "DeerFarm / CFK; en-ca store page not found in search; Steam release was 2026-05-18."
+    }
+  ],
+  "updates": [
+    {
+      "id": "PS5-0065",
+      "ps_store_url": "https://store.playstation.com/en-ca/concept/10014084",
+      "evidence": ["https://store.playstation.com/en-ca/concept/10014084"]
+    },
+    {
+      "id": "PS5-0322",
+      "deku_url": "https://www.dekudeals.com/items/keeper-6k4vc44cj5?format=all&country=ca&platform=all",
+      "evidence": ["https://www.dekudeals.com/items/keeper-6k4vc44cj5?format=all&country=ca&platform=all"]
+    }
+  ],
+  "flyer_prices": [],
+  "events": []
+}
