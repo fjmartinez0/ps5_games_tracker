@@ -2579,7 +2579,7 @@
    "kind": "sale",
    "changed_on": "2026-12-11",
    "change": "opened",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0228",
@@ -2594,7 +2594,7 @@
    "kind": "sale",
    "changed_on": "2026-12-11",
    "change": "opened",
-   "alerted": false
+   "alerted": true
   },
   {
    "game_id": "PS5-0252",
