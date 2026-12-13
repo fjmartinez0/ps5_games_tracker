@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -1329,6 +1329,14 @@
      "pct": 31,
      "event": null,
      "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-13",
+     "age": 21.3,
+     "pct": 31,
+     "event": null,
+     "store": "PNP Games",
      "us_pct": false
     }
    ],
@@ -29470,6 +29478,14 @@
      "pct": 13,
      "event": null,
      "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-13",
+     "age": 5.2,
+     "pct": 25,
+     "event": null,
+     "store": "Best Buy",
      "us_pct": false
     }
    ],

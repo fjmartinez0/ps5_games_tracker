@@ -2685,6 +2685,36 @@
    "changed_on": "2026-12-12",
    "change": "opened",
    "alerted": false
+  },
+  {
+   "game_id": "PS5-0004",
+   "format": "disc",
+   "store": "PNP Games",
+   "baseline": 64.99,
+   "price": 44.99,
+   "pct": 31,
+   "start": "2026-12-13",
+   "end": null,
+   "lowest_before": 44.99,
+   "kind": "sale",
+   "changed_on": "2026-12-13",
+   "change": "opened",
+   "alerted": false
+  },
+  {
+   "game_id": "PS5-0205",
+   "format": "disc",
+   "store": "Best Buy",
+   "baseline": 79.99,
+   "price": 59.99,
+   "pct": 25,
+   "start": "2026-12-13",
+   "end": null,
+   "lowest_before": 54.99,
+   "kind": "sale",
+   "changed_on": "2026-12-13",
+   "change": "opened",
+   "alerted": false
   }
  ],
  "closed": [
