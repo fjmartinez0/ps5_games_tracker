@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13",
+ "generated_at": "2026-12-14",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -31668,17 +31668,24 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-14",
+     "age": 3.6,
+     "pct": 25,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 25,
+      "price": 59.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },

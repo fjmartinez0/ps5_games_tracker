@@ -2715,6 +2715,21 @@
    "changed_on": "2026-12-13",
    "change": "opened",
    "alerted": false
+  },
+  {
+   "game_id": "PS5-0237",
+   "format": "disc",
+   "store": "PNP Games",
+   "baseline": 79.99,
+   "price": 59.99,
+   "pct": 25,
+   "start": "2026-12-14",
+   "end": null,
+   "lowest_before": 59.99,
+   "kind": "sale",
+   "changed_on": "2026-12-14",
+   "change": "opened",
+   "alerted": false
   }
  ],
  "closed": [
