@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14",
+ "generated_at": "2026-12-15",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -62,8 +62,8 @@
     },
     {
      "label": "3–6 Months",
-     "median": 28.0,
-     "games": 56
+     "median": 28,
+     "games": 57
     },
     {
      "label": "6–12 Months",
@@ -26427,6 +26427,14 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-15",
+     "age": 2.3,
+     "pct": 13,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -32010,6 +32018,22 @@
      "event": "PLAYSTATIONB",
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-15",
+     "age": 8.9,
+     "pct": 11,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-15",
+     "age": 8.9,
+     "pct": 11,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -33856,7 +33880,7 @@
     ],
     "disc": [
      14,
-     null,
+     14,
      null,
      null
     ]
@@ -33903,17 +33927,24 @@
      "event": "PLAYSTATIONB",
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-15",
+     "age": 3.2,
+     "pct": 14,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 14,
+      "price": 59.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
