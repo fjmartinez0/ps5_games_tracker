@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15",
+ "generated_at": "2026-12-16",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -718,14 +718,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 20
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -774,14 +774,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 21
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -926,14 +926,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 41
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -1490,14 +1490,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 33
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -1562,14 +1562,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -1689,6 +1689,14 @@
      "date": "2026-12-11",
      "age": 17.5,
      "pct": 43,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-16",
+     "age": 17.7,
+     "pct": 10,
      "event": null,
      "store": "PlayStation Store",
      "us_pct": false
@@ -1863,12 +1871,6 @@
       "price": 49.99,
       "store": "Best Buy",
       "end": null
-     },
-     "digital": {
-      "pct": 43,
-      "price": 51.29,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
      }
     }
    }
@@ -1918,14 +1920,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 10
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -2061,14 +2063,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 20
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -2728,14 +2730,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -2895,14 +2897,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -4716,14 +4718,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -4843,14 +4845,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -4884,14 +4886,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -5645,14 +5647,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 21
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -5805,14 +5807,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -5917,14 +5919,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 35
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -5958,14 +5960,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -5999,14 +6001,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -6333,14 +6335,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 50
+     "disc": 15
     },
     "basis": {
-     "digital": "own"
+     "disc": "own"
     }
    }
   },
@@ -6374,14 +6376,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -6574,14 +6576,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -6876,14 +6878,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 50
+     "disc": 44
     },
     "basis": {
-     "digital": "own"
+     "disc": "own"
     }
    }
   },
@@ -6995,14 +6997,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -7036,14 +7038,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -11247,14 +11249,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -11311,14 +11313,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -11891,14 +11893,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 20
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -11932,14 +11934,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -11988,14 +11990,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -12267,14 +12269,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -12323,14 +12325,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -12490,14 +12492,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -12577,14 +12579,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 50
     },
     "basis": {
-     "digital": "typical"
+     "disc": "own"
     }
    }
   },
@@ -12657,14 +12659,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 21
     },
     "basis": {
-     "digital": "typical"
+     "disc": "own"
     }
    }
   },
@@ -12832,14 +12834,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -12999,14 +13001,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -13095,14 +13097,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -13492,14 +13494,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 20
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -13588,14 +13590,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -13849,14 +13851,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -13921,14 +13923,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 15
     },
     "basis": {
-     "digital": "typical"
+     "disc": "own"
     }
    }
   },
@@ -14444,14 +14446,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 51
+     "disc": 50
     },
     "basis": {
-     "digital": "own"
+     "disc": "own"
     }
    }
   },
@@ -14596,14 +14598,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 25
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -14866,14 +14868,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -15009,14 +15011,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -15137,14 +15139,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 40
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -15193,14 +15195,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -15234,14 +15236,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -15739,14 +15741,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -15780,14 +15782,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -16074,14 +16076,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -16146,14 +16148,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -16187,14 +16189,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -16306,14 +16308,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -16492,6 +16494,14 @@
      "event": null,
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-16",
+     "age": 18.9,
+     "pct": 9,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -16513,14 +16523,13 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
-    "expected": true,
-    "pct": {
-     "digital": 30
-    },
-    "basis": {
-     "digital": "own"
+    "on_sale": {
+     "digital": {
+      "pct": 3,
+      "price": 48.79,
+      "store": "PlayStation Store",
+      "end": null
+     }
     }
    }
   },
@@ -17543,14 +17552,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -17631,14 +17640,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -17982,14 +17991,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 45
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -18141,14 +18150,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 40
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -18182,14 +18191,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -18522,14 +18531,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -18563,14 +18572,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -18957,14 +18966,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -18998,14 +19007,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -19039,14 +19048,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -19294,14 +19303,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -19350,14 +19359,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -19391,14 +19400,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -19447,14 +19456,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -19846,14 +19855,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -20021,14 +20030,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 35
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -20062,14 +20071,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -20103,14 +20112,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -20223,13 +20232,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 42,
-      "price": 46.39,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
-     }
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
+    "expected": true,
+    "pct": {
+     "disc": 27
+    },
+    "basis": {
+     "disc": "typical"
     }
    }
   },
@@ -20595,14 +20605,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 20
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -20706,14 +20716,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 25
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -20762,14 +20772,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -20858,14 +20868,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 38
     },
     "basis": {
-     "digital": "typical"
+     "disc": "own"
     }
    }
   },
@@ -20899,14 +20909,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -20940,14 +20950,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -20981,14 +20991,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -21307,14 +21317,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -21348,14 +21358,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -21467,14 +21477,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -21642,14 +21652,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -21706,14 +21716,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -22396,14 +22406,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -22500,14 +22510,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 25
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -22651,14 +22661,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -22803,14 +22813,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -22922,14 +22932,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -23479,14 +23489,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 20
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -23591,14 +23601,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 53
+     "disc": 27
     },
     "basis": {
-     "digital": "own"
+     "disc": "typical"
     }
    }
   },
@@ -23750,14 +23760,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -23806,14 +23816,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -23847,14 +23857,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -26085,14 +26095,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -26141,13 +26151,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 10,
-      "price": 21.59,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
-     }
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
+    "expected": true,
+    "pct": {
+     "disc": 27
+    },
+    "basis": {
+     "disc": "typical"
     }
    }
   },
@@ -26196,14 +26207,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -26501,13 +26512,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 25,
-      "price": 18.74,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
-     }
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
+    "expected": true,
+    "pct": {
+     "disc": 27
+    },
+    "basis": {
+     "disc": "typical"
     }
    }
   },
@@ -26595,14 +26607,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -26666,14 +26678,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -26840,14 +26852,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -28517,13 +28529,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 26.79,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
-     }
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
+    "expected": true,
+    "pct": {
+     "disc": 27
+    },
+    "basis": {
+     "disc": "typical"
     }
    }
   },
@@ -28588,14 +28601,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -28916,14 +28929,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -28972,14 +28985,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29043,14 +29056,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29099,14 +29112,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29155,14 +29168,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29219,14 +29232,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29275,14 +29288,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29316,14 +29329,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29387,14 +29400,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29568,14 +29581,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29790,14 +29803,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -29901,14 +29914,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30020,14 +30033,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30462,14 +30475,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30550,14 +30563,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30630,14 +30643,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30742,14 +30755,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30798,14 +30811,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30902,14 +30915,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -30973,14 +30986,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31044,14 +31057,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31140,13 +31153,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 25,
-      "price": 40.11,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
-     }
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
+    "expected": true,
+    "pct": {
+     "disc": 27
+    },
+    "basis": {
+     "disc": "typical"
     }
    }
   },
@@ -31195,14 +31209,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31251,14 +31265,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31322,14 +31336,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31378,14 +31392,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31442,14 +31456,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31498,14 +31512,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31789,14 +31803,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31845,14 +31859,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31901,14 +31915,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -31942,14 +31956,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -32092,14 +32106,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -32311,12 +32325,6 @@
       "price": 29.99,
       "store": "PNP Games",
       "end": null
-     },
-     "digital": {
-      "pct": 25,
-      "price": 29.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
      }
     }
    }
@@ -32688,14 +32696,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -32918,14 +32926,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33122,14 +33130,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33178,14 +33186,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33297,14 +33305,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33338,14 +33346,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33518,14 +33526,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33762,14 +33770,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33818,14 +33826,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -33859,14 +33867,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34111,14 +34119,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34152,14 +34160,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34193,14 +34201,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34398,14 +34406,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34454,14 +34462,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34510,14 +34518,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34566,14 +34574,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34739,12 +34747,6 @@
       "price": 39.99,
       "store": "PNP Games",
       "end": null
-     },
-     "digital": {
-      "pct": 50,
-      "price": 39.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-15"
      }
     }
    }
@@ -34779,14 +34781,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34835,14 +34837,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -34891,14 +34893,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35070,14 +35072,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35111,14 +35113,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35262,14 +35264,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35334,14 +35336,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35414,14 +35416,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35636,14 +35638,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -35692,14 +35694,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -36811,14 +36813,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -36867,14 +36869,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -36971,14 +36973,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37027,14 +37029,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37068,14 +37070,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37227,14 +37229,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37346,14 +37348,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37402,14 +37404,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37443,14 +37445,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37484,14 +37486,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37540,14 +37542,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37604,14 +37606,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37660,14 +37662,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37716,14 +37718,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37812,14 +37814,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37853,14 +37855,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37909,14 +37911,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37950,14 +37952,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -37991,14 +37993,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38174,14 +38176,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38215,14 +38217,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38256,14 +38258,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38297,14 +38299,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38368,14 +38370,14 @@
     }
    ],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38409,14 +38411,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38450,14 +38452,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38546,14 +38548,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38587,14 +38589,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38628,14 +38630,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38684,14 +38686,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38725,14 +38727,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38766,14 +38768,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38807,14 +38809,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38848,14 +38850,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -38959,14 +38961,14 @@
    ],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39000,14 +39002,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39041,14 +39043,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39082,14 +39084,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39123,14 +39125,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39164,14 +39166,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39205,14 +39207,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39246,14 +39248,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39287,14 +39289,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39328,14 +39330,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39369,14 +39371,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39410,14 +39412,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   },
@@ -39451,14 +39453,14 @@
    "obs_digital": [],
    "obs_disc": [],
    "next_expected": {
-    "event": "Holiday Sale 2026",
-    "start": "2026-12-16",
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
     "expected": true,
     "pct": {
-     "digital": 30
+     "disc": 27
     },
     "basis": {
-     "digital": "typical"
+     "disc": "typical"
     }
    }
   }
