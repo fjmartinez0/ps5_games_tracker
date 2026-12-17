@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16",
+ "generated_at": "2026-12-17",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -43,10 +43,10 @@
    ]
   },
   "disc": {
-   "games": 125,
+   "games": 126,
    "first_age_median": 3.9,
-   "first_pct_median": 21,
-   "within_3_months": 48,
+   "first_pct_median": 20.5,
+   "within_3_months": 49,
    "deepest": {
     "game_id": "PS5-0100",
     "title": "Sid Meier's Civilization VII",
@@ -57,8 +57,8 @@
    "buckets": [
     {
      "label": "0–3 Months",
-     "median": 23.5,
-     "games": 48
+     "median": 23,
+     "games": 49
     },
     {
      "label": "3–6 Months",
@@ -2671,6 +2671,22 @@
      "pct": 46,
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 14.6,
+     "pct": 46,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 14.6,
+     "pct": 46,
+     "event": null,
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
@@ -11548,6 +11564,14 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 15.9,
+     "pct": 30,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -16523,13 +16547,14 @@
     }
    ],
    "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 3,
-      "price": 48.79,
-      "store": "PlayStation Store",
-      "end": null
-     }
+    "event": "Boxing Week 2026",
+    "start": "2026-12-21",
+    "expected": true,
+    "pct": {
+     "disc": 10
+    },
+    "basis": {
+     "disc": "own"
     }
    }
   },
@@ -29397,17 +29422,32 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 2.8,
+     "pct": 13,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 2.8,
+     "pct": 13,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 13,
+      "price": 69.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
@@ -30308,6 +30348,22 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 10.3,
+     "pct": 38,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 10.3,
+     "pct": 38,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -30317,6 +30373,12 @@
       "price": 51.99,
       "store": "PlayStation Store",
       "end": "2026-12-22"
+     },
+     "disc": {
+      "pct": 38,
+      "price": 49.99,
+      "store": "PNP Games",
+      "end": null
      }
     }
    }
@@ -35261,17 +35323,32 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 8.7,
+     "pct": 36,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-17",
+     "age": 8.7,
+     "pct": 36,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 36,
+      "price": 34.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
@@ -38747,7 +38824,7 @@
      null
     ],
     "disc": [
-     null,
+     13,
      null,
      null,
      null
@@ -38755,27 +38832,41 @@
    },
    "first": {
     "digital": null,
-    "disc": null
+    "disc": {
+     "age": 1.4,
+     "pct": 13,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    }
    },
    "lowest": {
     "digital": 39.99,
-    "disc": 39.99
+    "disc": 34.99
    },
    "launch": {
     "digital": 39.99,
     "disc": 39.99
    },
    "obs_digital": [],
-   "obs_disc": [],
+   "obs_disc": [
+    {
+     "date": "2026-12-17",
+     "age": 1.4,
+     "pct": 13,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    }
+   ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 13,
+      "price": 34.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
