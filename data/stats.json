@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19",
+ "generated_at": "2026-12-20",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -57,7 +57,7 @@
    "buckets": [
     {
      "label": "0–3 Months",
-     "median": 23.5,
+     "median": 24.5,
      "games": 50
     },
     {
@@ -17565,6 +17565,30 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 15.2,
+     "pct": 67,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 15.2,
+     "pct": 67,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 15.2,
+     "pct": 67,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -17876,6 +17900,14 @@
      "pct": 33,
      "event": null,
      "store": "Video Games Plus",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 18.7,
+     "pct": 58,
+     "event": null,
+     "store": "PNP Games",
      "us_pct": false
     }
    ],
@@ -23184,6 +23216,14 @@
      "event": null,
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 14.3,
+     "pct": 55,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -26770,17 +26810,24 @@
      "event": "PLAYSTATIONB",
      "store": "EB Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 2.6,
+     "pct": 20,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 20,
+      "price": 79.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
@@ -30457,6 +30504,14 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 10.4,
+     "pct": 38,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -31521,17 +31576,32 @@
      "event": "PLAYSTATIONB",
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 2.9,
+     "pct": 21,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 2.9,
+     "pct": 21,
+     "event": null,
+     "store": "Video Games Plus",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 21,
+      "price": 54.99,
+      "store": "PNP Games",
+      "end": null
+     }
     }
    }
   },
@@ -35525,6 +35595,14 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 8.8,
+     "pct": 36,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -38582,7 +38660,7 @@
      null
     ],
     "disc": [
-     17,
+     33,
      null,
      null,
      null
@@ -38606,7 +38684,7 @@
    },
    "lowest": {
     "digital": 76.49,
-    "disc": 74.99
+    "disc": 59.99
    },
    "launch": {
     "digital": 89.99,
@@ -38630,17 +38708,24 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-20",
+     "age": 1.9,
+     "pct": 33,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
+    "on_sale": {
+     "disc": {
+      "pct": 33,
+      "price": 59.99,
+      "store": "Best Buy",
+      "end": null
+     }
     }
    }
   },
