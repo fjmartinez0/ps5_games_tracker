@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20",
+ "generated_at": "2026-12-21",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -72,8 +72,8 @@
     },
     {
      "label": "12+ Months",
-     "median": 36,
-     "games": 55
+     "median": 37.0,
+     "games": 56
     }
    ]
   }
@@ -717,17 +717,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0002": {
    "buckets": {
@@ -773,17 +763,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0003": {
    "buckets": {
@@ -925,17 +905,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0004": {
    "buckets": {
@@ -1483,17 +1453,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0006": {
    "buckets": {
@@ -1555,17 +1515,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0007": {
    "buckets": {
@@ -1913,17 +1863,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0009": {
    "buckets": {
@@ -2746,17 +2686,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0013": {
    "buckets": {
@@ -2913,17 +2843,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0014": {
    "buckets": {
@@ -4734,17 +4654,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0017": {
    "buckets": {
@@ -4861,17 +4771,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0019": {
    "buckets": {
@@ -4902,17 +4802,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0020": {
    "buckets": {
@@ -5663,17 +5553,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0025": {
    "buckets": {
@@ -5823,17 +5703,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0026": {
    "buckets": {
@@ -5935,17 +5805,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0027": {
    "buckets": {
@@ -5976,17 +5836,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0028": {
    "buckets": {
@@ -6017,17 +5867,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0029": {
    "buckets": {
@@ -6351,17 +6191,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 15
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0031": {
    "buckets": {
@@ -6392,17 +6222,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0033": {
    "buckets": {
@@ -6901,17 +6721,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 44
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0036": {
    "buckets": {
@@ -7020,17 +6830,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0037": {
    "buckets": {
@@ -7061,17 +6861,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0038": {
    "buckets": {
@@ -11280,17 +11070,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0042": {
    "buckets": {
@@ -11344,17 +11124,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0043": {
    "buckets": {
@@ -11980,17 +11750,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0048": {
    "buckets": {
@@ -12036,17 +11796,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0051": {
    "buckets": {
@@ -12315,17 +12065,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0053": {
    "buckets": {
@@ -12371,17 +12111,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0054": {
    "buckets": {
@@ -12538,17 +12268,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0056": {
    "buckets": {
@@ -12625,17 +12345,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 50
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0057": {
    "buckets": {
@@ -12705,17 +12415,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 21
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0058": {
    "buckets": {
@@ -12880,17 +12580,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0061": {
    "buckets": {
@@ -13047,17 +12737,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0065": {
    "buckets": {
@@ -13143,17 +12823,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0068": {
    "buckets": {
@@ -13540,17 +13210,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0071": {
    "buckets": {
@@ -13636,17 +13296,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0072": {
    "buckets": {
@@ -13723,7 +13373,7 @@
      27,
      27,
      null,
-     null
+     55
     ]
    },
    "first": {
@@ -13744,7 +13394,7 @@
    },
    "lowest": {
     "digital": 32.09,
-    "disc": 39.99
+    "disc": 24.99
    },
    "launch": {
     "digital": 53.49,
@@ -13792,13 +13442,21 @@
      "event": null,
      "store": "PNP Games",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 13.7,
+     "pct": 55,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
     "on_sale": {
      "disc": {
-      "pct": 27,
-      "price": 39.99,
+      "pct": 55,
+      "price": 24.99,
       "store": "PNP Games",
       "end": null
      }
@@ -13905,17 +13563,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0077": {
    "buckets": {
@@ -13977,17 +13625,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 15
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0078": {
    "buckets": {
@@ -14500,17 +14138,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 50
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0081": {
    "buckets": {
@@ -14652,17 +14280,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0082": {
    "buckets": {
@@ -14922,17 +14540,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0084": {
    "buckets": {
@@ -15065,17 +14673,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0085": {
    "buckets": {
@@ -15193,17 +14791,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0086": {
    "buckets": {
@@ -15249,17 +14837,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0087": {
    "buckets": {
@@ -15290,17 +14868,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0088": {
    "buckets": {
@@ -15468,6 +15036,14 @@
      "date": "2026-12-03",
      "age": 14.0,
      "pct": 30,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 14.6,
+     "pct": 55,
      "event": null,
      "store": "PNP Games",
      "us_pct": false
@@ -15795,17 +15371,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0091": {
    "buckets": {
@@ -15836,17 +15402,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0092": {
    "buckets": {
@@ -16130,17 +15686,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0094": {
    "buckets": {
@@ -16202,17 +15748,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0095": {
    "buckets": {
@@ -16243,17 +15779,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0096": {
    "buckets": {
@@ -16362,17 +15888,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0099": {
    "buckets": {
@@ -16577,17 +16093,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 10
-    },
-    "basis": {
-     "disc": "own"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0100": {
    "buckets": {
@@ -17631,17 +17137,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0103": {
    "buckets": {
@@ -17719,17 +17215,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0104": {
    "buckets": {
@@ -18078,17 +17564,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0107": {
    "buckets": {
@@ -18237,17 +17713,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0108": {
    "buckets": {
@@ -18278,17 +17744,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0110": {
    "buckets": {
@@ -18618,17 +18074,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0113": {
    "buckets": {
@@ -18659,17 +18105,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0114": {
    "buckets": {
@@ -19053,17 +18489,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0117": {
    "buckets": {
@@ -19094,17 +18520,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0118": {
    "buckets": {
@@ -19135,17 +18551,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0119": {
    "buckets": {
@@ -19390,17 +18796,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0122": {
    "buckets": {
@@ -19446,17 +18842,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0123": {
    "buckets": {
@@ -19487,17 +18873,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0124": {
    "buckets": {
@@ -19543,17 +18919,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0125": {
    "buckets": {
@@ -19966,17 +19332,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0129": {
    "buckets": {
@@ -20141,17 +19497,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0130": {
    "buckets": {
@@ -20182,17 +19528,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0131": {
    "buckets": {
@@ -20223,17 +19559,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0132": {
    "buckets": {
@@ -20343,17 +19669,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0135": {
    "buckets": {
@@ -20834,17 +20150,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0138": {
    "buckets": {
@@ -20890,17 +20196,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0139": {
    "buckets": {
@@ -20984,17 +20280,24 @@
      "event": "PLAYSTATIONB",
      "store": "Best Buy",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 14.8,
+     "pct": 38,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 38
-    },
-    "basis": {
-     "disc": "own"
+    "on_sale": {
+     "disc": {
+      "pct": 38,
+      "price": 24.99,
+      "store": "Best Buy",
+      "end": null
+     }
     }
    }
   },
@@ -21027,17 +20330,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0141": {
    "buckets": {
@@ -21068,17 +20361,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0142": {
    "buckets": {
@@ -21109,17 +20392,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0143": {
    "buckets": {
@@ -21435,17 +20708,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0146": {
    "buckets": {
@@ -21476,17 +20739,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0148": {
    "buckets": {
@@ -21595,17 +20848,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0150": {
    "buckets": {
@@ -21770,17 +21013,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0153": {
    "buckets": {
@@ -21834,17 +21067,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0154": {
    "buckets": {
@@ -22279,6 +21502,22 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 16.4,
+     "pct": 29,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 16.4,
+     "pct": 29,
+     "event": null,
+     "store": "PNP Games",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -22532,17 +21771,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0157": {
    "buckets": {
@@ -22636,17 +21865,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0160": {
    "buckets": {
@@ -22787,17 +22006,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0161": {
    "buckets": {
@@ -22939,17 +22148,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0163": {
    "buckets": {
@@ -23058,17 +22257,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0165": {
    "buckets": {
@@ -23223,6 +22412,22 @@
      "pct": 55,
      "event": null,
      "store": "PNP Games",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 14.4,
+     "pct": 55,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 14.4,
+     "pct": 55,
+     "event": null,
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
@@ -23623,17 +22828,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0170": {
    "buckets": {
@@ -23735,17 +22930,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0171": {
    "buckets": {
@@ -23894,17 +23079,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0172": {
    "buckets": {
@@ -23950,17 +23125,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0173": {
    "buckets": {
@@ -23991,17 +23156,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0174": {
    "buckets": {
@@ -26229,17 +25384,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0176": {
    "buckets": {
@@ -26285,17 +25430,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0177": {
    "buckets": {
@@ -26341,17 +25476,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0179": {
    "buckets": {
@@ -26646,17 +25771,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0183": {
    "buckets": {
@@ -26741,17 +25856,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0184": {
    "buckets": {
@@ -26943,7 +26048,7 @@
      "disc": {
       "pct": 44,
       "price": 49.99,
-      "store": "Video Games Plus",
+      "store": "Best Buy",
       "end": null
      }
     }
@@ -26993,17 +26098,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0188": {
    "buckets": {
@@ -28670,17 +27765,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0191": {
    "buckets": {
@@ -28742,17 +27827,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0193": {
    "buckets": {
@@ -29141,17 +28216,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0198": {
    "buckets": {
@@ -29212,17 +28277,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0199": {
    "buckets": {
@@ -29268,17 +28323,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0200": {
    "buckets": {
@@ -29324,17 +28369,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0201": {
    "buckets": {
@@ -29388,17 +28423,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0202": {
    "buckets": {
@@ -29444,17 +28469,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0203": {
    "buckets": {
@@ -29485,17 +28500,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0204": {
    "buckets": {
@@ -29760,17 +28765,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0207": {
    "buckets": {
@@ -29982,17 +28977,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0210": {
    "buckets": {
@@ -30093,17 +29078,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0211": {
    "buckets": {
@@ -30212,17 +29187,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0214": {
    "buckets": {
@@ -30678,17 +29643,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0218": {
    "buckets": {
@@ -30766,17 +29721,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0220": {
    "buckets": {
@@ -30846,17 +29791,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0221": {
    "buckets": {
@@ -30918,17 +29853,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0222": {
    "buckets": {
@@ -30959,17 +29884,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0223": {
    "buckets": {
@@ -31015,17 +29930,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0224": {
    "buckets": {
@@ -31142,17 +30047,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0226": {
    "buckets": {
@@ -31227,6 +30122,14 @@
      "event": null,
      "store": "Video Games Plus",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 2.5,
+     "pct": 20,
+     "event": null,
+     "store": "Best Buy",
+     "us_pct": false
     }
    ],
    "next_expected": {
@@ -31299,17 +30202,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0228": {
    "buckets": {
@@ -31395,17 +30288,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0229": {
    "buckets": {
@@ -31451,17 +30334,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0230": {
    "buckets": {
@@ -31507,17 +30380,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0231": {
    "buckets": {
@@ -31649,17 +30512,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0234": {
    "buckets": {
@@ -31713,17 +30566,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0235": {
    "buckets": {
@@ -31769,17 +30612,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0236": {
    "buckets": {
@@ -31869,6 +30702,14 @@
      "pct": 10,
      "event": null,
      "store": "Best Buy",
+     "us_pct": false
+    },
+    {
+     "date": "2026-12-21",
+     "age": 8.5,
+     "pct": 40,
+     "event": null,
+     "store": "Video Games Plus",
      "us_pct": false
     }
    ],
@@ -32139,17 +30980,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0246": {
    "buckets": {
@@ -32195,17 +31026,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0248": {
    "buckets": {
@@ -32236,17 +31057,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0249": {
    "buckets": {
@@ -32386,17 +31197,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0251": {
    "buckets": {
@@ -32984,17 +31785,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0257": {
    "buckets": {
@@ -33214,17 +32005,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0261": {
    "buckets": {
@@ -33440,17 +32221,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0267": {
    "buckets": {
@@ -33496,17 +32267,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0269": {
    "buckets": {
@@ -33615,17 +32376,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0271": {
    "buckets": {
@@ -33656,17 +32407,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0272": {
    "buckets": {
@@ -33836,17 +32577,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0275": {
    "buckets": {
@@ -34080,17 +32811,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0279": {
    "buckets": {
@@ -34136,17 +32857,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0281": {
    "buckets": {
@@ -34177,17 +32888,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0282": {
    "buckets": {
@@ -34429,17 +33130,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0286": {
    "buckets": {
@@ -34470,17 +33161,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0287": {
    "buckets": {
@@ -34511,17 +33192,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0288": {
    "buckets": {
@@ -34779,17 +33450,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0291": {
    "buckets": {
@@ -34835,17 +33496,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0292": {
    "buckets": {
@@ -34891,17 +33542,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0293": {
    "buckets": {
@@ -35098,17 +33739,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0295": {
    "buckets": {
@@ -35154,17 +33785,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0296": {
    "buckets": {
@@ -35210,17 +33831,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0297": {
    "buckets": {
@@ -35389,17 +34000,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0299": {
    "buckets": {
@@ -35430,17 +34031,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0300": {
    "buckets": {
@@ -35676,17 +34267,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0302": {
    "buckets": {
@@ -35756,17 +34337,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0303": {
    "buckets": {
@@ -35978,17 +34549,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0305": {
    "buckets": {
@@ -36034,17 +34595,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0306": {
    "buckets": {
@@ -37153,17 +35704,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0308": {
    "buckets": {
@@ -37209,17 +35750,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0309": {
    "buckets": {
@@ -37313,17 +35844,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0311": {
    "buckets": {
@@ -37369,17 +35890,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0312": {
    "buckets": {
@@ -37410,17 +35921,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0314": {
    "buckets": {
@@ -37569,17 +36070,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0316": {
    "buckets": {
@@ -37688,17 +36179,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0319": {
    "buckets": {
@@ -37744,17 +36225,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0320": {
    "buckets": {
@@ -37785,17 +36256,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0321": {
    "buckets": {
@@ -37826,17 +36287,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0322": {
    "buckets": {
@@ -37882,17 +36333,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0323": {
    "buckets": {
@@ -37946,17 +36387,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0324": {
    "buckets": {
@@ -38002,17 +36433,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0325": {
    "buckets": {
@@ -38058,17 +36479,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0327": {
    "buckets": {
@@ -38154,17 +36565,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0329": {
    "buckets": {
@@ -38195,17 +36596,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0330": {
    "buckets": {
@@ -38251,17 +36642,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0331": {
    "buckets": {
@@ -38292,17 +36673,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0332": {
    "buckets": {
@@ -38333,17 +36704,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0333": {
    "buckets": {
@@ -38516,17 +36877,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0336": {
    "buckets": {
@@ -38557,17 +36908,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0339": {
    "buckets": {
@@ -38598,17 +36939,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0341": {
    "buckets": {
@@ -38639,17 +36970,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0346": {
    "buckets": {
@@ -38758,17 +37079,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0352": {
    "buckets": {
@@ -38799,17 +37110,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0353": {
    "buckets": {
@@ -38895,17 +37196,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0355": {
    "buckets": {
@@ -38936,17 +37227,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0356": {
    "buckets": {
@@ -38977,17 +37258,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0362": {
    "buckets": {
@@ -39033,17 +37304,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0364": {
    "buckets": {
@@ -39074,17 +37335,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0366": {
    "buckets": {
@@ -39170,17 +37421,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0380": {
    "buckets": {
@@ -39211,17 +37452,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0381": {
    "buckets": {
@@ -39322,17 +37553,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0383": {
    "buckets": {
@@ -39363,17 +37584,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0385": {
    "buckets": {
@@ -39404,17 +37615,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0390": {
    "buckets": {
@@ -39445,17 +37646,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0397": {
    "buckets": {
@@ -39486,17 +37677,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0413": {
    "buckets": {
@@ -39527,17 +37708,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0415": {
    "buckets": {
@@ -39568,17 +37739,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0416": {
    "buckets": {
@@ -39609,17 +37770,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0417": {
    "buckets": {
@@ -39650,17 +37801,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0418": {
    "buckets": {
@@ -39691,17 +37832,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0427": {
    "buckets": {
@@ -39732,17 +37863,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   },
   "PS5-0432": {
    "buckets": {
@@ -39773,17 +37894,7 @@
    },
    "obs_digital": [],
    "obs_disc": [],
-   "next_expected": {
-    "event": "Boxing Week 2026",
-    "start": "2026-12-21",
-    "expected": true,
-    "pct": {
-     "disc": 27
-    },
-    "basis": {
-     "disc": "typical"
-    }
-   }
+   "next_expected": null
   }
  }
 }
