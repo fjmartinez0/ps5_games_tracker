@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22",
+ "generated_at": "2026-12-23",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -3214,6 +3214,14 @@
      "event": null,
      "store": "PlayStation Store",
      "us_pct": false
+    },
+    {
+     "date": "2026-12-23",
+     "age": 22.6,
+     "pct": 10,
+     "event": null,
+     "store": "PlayStation Store",
+     "us_pct": false
     }
    ],
    "obs_disc": [
@@ -3368,6 +3376,12 @@
       "pct": 34,
       "price": 58.98,
       "store": "Best Buy",
+      "end": null
+     },
+     "digital": {
+      "pct": 5,
+      "price": 84.39,
+      "store": "PlayStation Store",
       "end": null
      }
     }
@@ -5427,16 +5441,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 30,
-      "price": 55.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0023": {
    "buckets": {
@@ -6191,16 +6196,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 42.79,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0030": {
    "buckets": {
@@ -11449,16 +11445,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 60,
-      "price": 13.39,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0044": {
    "buckets": {
@@ -12788,16 +12775,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 75,
-      "price": 6.74,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0060": {
    "buckets": {
@@ -13133,16 +13111,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 40,
-      "price": 47.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0066": {
    "buckets": {
@@ -15729,12 +15698,6 @@
       "price": 39.99,
       "store": "Video Games Plus",
       "end": null
-     },
-     "digital": {
-      "pct": 40,
-      "price": 16.19,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
      }
     }
    }
@@ -19146,12 +19109,6 @@
       "price": 29.99,
       "store": "Video Games Plus",
       "end": null
-     },
-     "digital": {
-      "pct": 50,
-      "price": 39.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
      }
     }
    }
@@ -20564,16 +20521,7 @@
      "us_pct": false
     }
    ],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 40,
-      "price": 20.09,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0136": {
    "buckets": {
@@ -21416,16 +21364,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 60,
-      "price": 7.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0145": {
    "buckets": {
@@ -21613,16 +21552,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 80,
-      "price": 5.39,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0149": {
    "buckets": {
@@ -22534,12 +22464,6 @@
       "price": 39.99,
       "store": "PNP Games",
       "end": null
-     },
-     "digital": {
-      "pct": 45,
-      "price": 18.41,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
      }
     }
    }
@@ -23118,16 +23042,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 50,
-      "price": 26.74,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0164": {
    "buckets": {
@@ -30190,16 +30105,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 74.79,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0209": {
    "buckets": {
@@ -30426,16 +30332,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 30,
-      "price": 18.89,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0213": {
    "buckets": {
@@ -30544,16 +30441,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 35,
-      "price": 17.54,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0215": {
    "buckets": {
@@ -30792,12 +30680,6 @@
    ],
    "next_expected": {
     "on_sale": {
-     "digital": {
-      "pct": 35,
-      "price": 51.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     },
      "disc": {
       "pct": 38,
       "price": 49.99,
@@ -33564,16 +33446,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 35,
-      "price": 34.76,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0259": {
    "buckets": {
@@ -33659,16 +33532,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 40,
-      "price": 11.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0260": {
    "buckets": {
@@ -33842,12 +33706,6 @@
    ],
    "next_expected": {
     "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 23.19,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     },
      "disc": {
       "pct": 18,
       "price": 44.99,
@@ -34348,12 +34206,6 @@
       "price": 64.99,
       "store": "Video Games Plus",
       "end": null
-     },
-     "digital": {
-      "pct": 40,
-      "price": 40.19,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
      }
     }
    }
@@ -34530,12 +34382,6 @@
    ],
    "next_expected": {
     "on_sale": {
-     "digital": {
-      "pct": 60,
-      "price": 31.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     },
      "disc": {
       "pct": 56,
       "price": 39.99,
@@ -34613,16 +34459,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 40,
-      "price": 16.19,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0277": {
    "buckets": {
@@ -35899,12 +35736,6 @@
       "price": 39.99,
       "store": "Video Games Plus",
       "end": null
-     },
-     "digital": {
-      "pct": 35,
-      "price": 21.76,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
      }
     }
    }
@@ -37924,16 +37755,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 70,
-      "price": 16.04,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0310": {
    "buckets": {
@@ -38275,16 +38097,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 50,
-      "price": 23.49,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0318": {
    "buckets": {
@@ -39132,16 +38945,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 26.79,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0335": {
    "buckets": {
@@ -39585,16 +39389,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 31.99,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0354": {
    "buckets": {
@@ -40044,16 +39839,7 @@
     }
    ],
    "obs_disc": [],
-   "next_expected": {
-    "on_sale": {
-     "digital": {
-      "pct": 20,
-      "price": 26.79,
-      "store": "PlayStation Store",
-      "end": "2026-12-22"
-     }
-    }
-   }
+   "next_expected": null
   },
   "PS5-0382": {
    "buckets": {
