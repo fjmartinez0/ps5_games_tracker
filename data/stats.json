@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-24",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -3376,12 +3376,6 @@
       "pct": 34,
       "price": 58.98,
       "store": "Best Buy",
-      "end": null
-     },
-     "digital": {
-      "pct": 5,
-      "price": 84.39,
-      "store": "PlayStation Store",
       "end": null
      }
     }
