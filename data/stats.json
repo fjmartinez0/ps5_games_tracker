@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28",
+ "generated_at": "2026-12-29",
  "buckets": [
   "0–3 Months",
   "3–6 Months",
@@ -40274,6 +40274,37 @@
    },
    "launch": {
     "digital": 66.99,
+    "disc": null
+   },
+   "obs_digital": [],
+   "obs_disc": [],
+   "next_expected": null
+  },
+  "PS5-0429": {
+   "buckets": {
+    "digital": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "disc": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "first": {
+    "digital": null,
+    "disc": null
+   },
+   "lowest": {
+    "digital": 86.49,
+    "disc": null
+   },
+   "launch": {
+    "digital": 86.49,
     "disc": null
    },
    "obs_digital": [],
